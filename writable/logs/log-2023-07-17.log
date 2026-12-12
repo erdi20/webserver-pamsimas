@@ -1,0 +1,48 @@
+ERROR - 2023-07-17 07:43:48 --> Table 'sipega.ubah_apbd' doesn't exist
+CRITICAL - 2023-07-17 07:43:48 --> Table 'sipega.ubah_apbd' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, (SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, (SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, (SE...')
+#3 E:\laragon\www\sipega\app\Models\Mgr298.php(11): CodeIgniter\Database\BaseConnection->query('SELECT a.*, (SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr298.php(29): App\Models\Mgr298->getData('')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr298->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr298))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-17 07:43:55 --> Table 'sipega.ubah_apbd' doesn't exist
+CRITICAL - 2023-07-17 07:43:55 --> Table 'sipega.ubah_apbd' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, (SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, (SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, (SE...')
+#3 E:\laragon\www\sipega\app\Models\Mgr298.php(11): CodeIgniter\Database\BaseConnection->query('SELECT a.*, (SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr298.php(29): App\Models\Mgr298->getData('')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr298->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr298))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-17 07:45:12 --> Table 'sipega.ubah_apbd_detail' doesn't exist
+CRITICAL - 2023-07-17 07:45:12 --> Table 'sipega.ubah_apbd_detail' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, (SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, (SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, (SE...')
+#3 E:\laragon\www\sipega\app\Models\Mgr298.php(11): CodeIgniter\Database\BaseConnection->query('SELECT a.*, (SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr298.php(29): App\Models\Mgr298->getData('')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr298->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr298))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-17 08:04:49 --> Unknown column 'id_geser' in 'where clause'
+CRITICAL - 2023-07-17 08:04:49 --> Unknown column 'id_geser' in 'where clause'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, (SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, (SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, (SE...')
+#3 E:\laragon\www\sipega\app\Models\Mgr298.php(11): CodeIgniter\Database\BaseConnection->query('SELECT a.*, (SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr298.php(29): App\Models\Mgr298->getData('')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr298->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr298))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

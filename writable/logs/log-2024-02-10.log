@@ -1,0 +1,68 @@
+ERROR - 2024-02-10 20:06:45 --> Unknown column 'a.id_opd' in 'field list'
+CRITICAL - 2024-02-10 20:06:45 --> Unknown column 'a.id_opd' in 'field list'
+#0 E:\laragon\www\ben\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id, a....', 0)
+#1 E:\laragon\www\ben\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id, a....')
+#2 E:\laragon\www\ben\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id, a....')
+#3 E:\laragon\www\ben\app\Models\Mlog.php(33): CodeIgniter\Database\BaseConnection->query('SELECT a.id, a....')
+#4 E:\laragon\www\ben\app\Controllers\BaseController.php(115): App\Models\Mlog->CekLogin('1586930688', '6d8036e3af6e65d...')
+#5 E:\laragon\www\ben\app\Controllers\Sistem.php(6): App\Controllers\BaseController->CekLogin()
+#6 E:\laragon\www\ben\system\CodeIgniter.php(809): App\Controllers\Sistem->__construct()
+#7 E:\laragon\www\ben\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#8 E:\laragon\www\ben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\ben\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-10 20:09:49 --> Undefined property: stdClass::$id_opd
+#0 E:\laragon\www\simaben\app\Controllers\BaseController.php(149): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 149, Array)
+#1 E:\laragon\www\simaben\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#2 E:\laragon\www\simaben\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#3 E:\laragon\www\simaben\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#4 E:\laragon\www\simaben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\simaben\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-02-10 20:10:30 --> Undefined variable: idopd
+#0 E:\laragon\www\simaben\app\Controllers\BaseController.php(182): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 182, Array)
+#1 E:\laragon\www\simaben\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#2 E:\laragon\www\simaben\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#3 E:\laragon\www\simaben\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#4 E:\laragon\www\simaben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\simaben\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2024-02-10 20:15:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+CRITICAL - 2024-02-10 20:15:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+#0 E:\laragon\www\simaben\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id AS ...', 0)
+#1 E:\laragon\www\simaben\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id AS ...')
+#2 E:\laragon\www\simaben\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id AS ...')
+#3 E:\laragon\www\simaben\app\Models\Mlog.php(43): CodeIgniter\Database\BaseConnection->query('SELECT a.id AS ...')
+#4 E:\laragon\www\simaben\app\Controllers\BaseController.php(154): App\Models\Mlog->CekMenu('001', '000')
+#5 E:\laragon\www\simaben\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#6 E:\laragon\www\simaben\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 E:\laragon\www\simaben\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 E:\laragon\www\simaben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\simaben\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2024-02-10 20:17:50 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+CRITICAL - 2024-02-10 20:17:50 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+#0 E:\laragon\www\simaben\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id AS ...', 0)
+#1 E:\laragon\www\simaben\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id AS ...')
+#2 E:\laragon\www\simaben\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id AS ...')
+#3 E:\laragon\www\simaben\app\Models\Mlog.php(43): CodeIgniter\Database\BaseConnection->query('SELECT a.id AS ...')
+#4 E:\laragon\www\simaben\app\Controllers\BaseController.php(154): App\Models\Mlog->CekMenu('001', '000')
+#5 E:\laragon\www\simaben\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#6 E:\laragon\www\simaben\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 E:\laragon\www\simaben\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 E:\laragon\www\simaben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\simaben\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2024-02-10 20:27:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+CRITICAL - 2024-02-10 20:27:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') GROUP BY a.id ORDER BY a.urut' at line 1
+#0 E:\laragon\www\simaben\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id AS ...', 0)
+#1 E:\laragon\www\simaben\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id AS ...')
+#2 E:\laragon\www\simaben\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id AS ...')
+#3 E:\laragon\www\simaben\app\Models\Mlog.php(43): CodeIgniter\Database\BaseConnection->query('SELECT a.id AS ...')
+#4 E:\laragon\www\simaben\app\Controllers\BaseController.php(154): App\Models\Mlog->CekMenu('001', '000')
+#5 E:\laragon\www\simaben\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#6 E:\laragon\www\simaben\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 E:\laragon\www\simaben\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 E:\laragon\www\simaben\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\simaben\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

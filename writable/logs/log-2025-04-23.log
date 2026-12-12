@@ -1,0 +1,45 @@
+CRITICAL - 2025-04-23 16:28:00 --> Undefined variable: jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(244): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 244, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-04-23 18:10:20 --> Undefined variable: jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(244): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 244, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-04-23 18:12:48 --> Undefined variable: jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(271): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 271, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2025-04-23 18:13:53 --> Incorrect DATE value: '202502'
+CRITICAL - 2025-04-23 18:13:53 --> Incorrect DATE value: '202502'
+#0 D:\laragon\www\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pamsimas\app\Models\Mtr980.php(98): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(295): App\Models\Mtr980->jt_denda('202502', '01', 2)
+#5 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#6 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#7 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-04-23 18:18:02 --> Call to undefined method App\Controllers\Tr980::simpanDenda()
+#0 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2025-04-23 18:20:44 --> Call to undefined method App\Controllers\Tr980::simpanDenda()
+#0 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}

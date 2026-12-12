@@ -1,0 +1,38 @@
+CRITICAL - 2023-06-02 09:45:45 --> Undefined property: App\Controllers\Un549::$mun549
+#0 E:\laragon\www\sipega\app\Controllers\Un549.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 26, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Un549->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Un549))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-06-02 09:46:59 --> Undefined property: App\Controllers\Un549::$mun549
+#0 E:\laragon\www\sipega\app\Controllers\Un549.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 26, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Un549->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Un549))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-06-02 14:58:36 --> Undefined property: stdClass::$status
+#0 E:\laragon\www\sipega\app\Views\ak755.php(94): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 94, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(157): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Ak755.php(22): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Ak755->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-06-02 14:59:10 --> Undefined property: stdClass::$status
+#0 E:\laragon\www\sipega\app\Views\ak755.php(164): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 164, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(157): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Ak755.php(22): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Ak755->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

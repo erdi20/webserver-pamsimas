@@ -1,0 +1,40 @@
+CRITICAL - 2024-03-01 08:40:15 --> Undefined variable: menu
+#0 E:\laragon\www\wpos\app\Controllers\Fo110.php(142): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 142, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Fo110->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fo110))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2024-03-01 19:36:27 --> Table 'wpos.grup' doesn't exist
+CRITICAL - 2024-03-01 19:36:27 --> Table 'wpos.grup' doesn't exist
+#0 E:\laragon\www\wpos\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM g...', 0)
+#1 E:\laragon\www\wpos\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM g...')
+#2 E:\laragon\www\wpos\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM g...')
+#3 E:\laragon\www\wpos\app\Models\Mak755.php(12): CodeIgniter\Database\BaseConnection->query('SELECT * FROM g...')
+#4 E:\laragon\www\wpos\app\Controllers\Ak755.php(21): App\Models\Mak755->getGrup()
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Ak755->index()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-03-01 19:44:45 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\wpos\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\wpos\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\wpos\app\Controllers\Ak755.php(21): CodeIgniter\Model->__call('getGrup', Array)
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Ak755->index()
+#4 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-03-01 19:45:56 --> Undefined variable: dtxgrup
+#0 E:\laragon\www\wpos\app\Views\ak755.php(91): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 91, Array)
+#1 E:\laragon\www\wpos\app\Views\basis.php(160): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\wpos\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\wpos\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\wpos\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\wpos\app\Controllers\Ak755.php(21): view('basis', Array)
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Ak755->index()
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#8 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

@@ -1,0 +1,47 @@
+CRITICAL - 2023-05-12 08:05:14 --> Undefined property: App\Controllers\Od891::$mod891
+#0 E:\laragon\www\sipega\app\Controllers\Od891.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 26, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Od891->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Od891))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-05-12 08:05:53 --> Undefined property: App\Controllers\Od891::$mod891
+#0 E:\laragon\www\sipega\app\Controllers\Od891.php(26): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 26, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Od891->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Od891))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-05-12 13:01:09 --> Undefined offset: 2
+#0 E:\laragon\www\sipega\app\Controllers\Od891.php(8): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 8, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Od891->__construct()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-05-12 13:01:27 --> Undefined offset: 2
+#0 E:\laragon\www\sipega\app\Controllers\Od891.php(8): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 8, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Od891->__construct()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-05-12 13:05:43 --> Undefined offset: 2
+#0 E:\laragon\www\sipega\app\Controllers\Od891.php(8): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 8, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Od891->__construct()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-05-12 13:27:45 --> Unknown column 'id_opd' in 'where clause'
+CRITICAL - 2023-05-12 13:27:45 --> Unknown column 'id_opd' in 'where clause'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM a...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM a...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM a...')
+#3 E:\laragon\www\sipega\app\Models\Mod891.php(17): CodeIgniter\Database\BaseConnection->query('SELECT * FROM a...')
+#4 E:\laragon\www\sipega\app\Controllers\Od891.php(100): App\Models\Mod891->CekUse('1683872856')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Od891->delete()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Od891))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

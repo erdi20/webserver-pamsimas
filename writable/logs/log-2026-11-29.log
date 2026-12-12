@@ -1,0 +1,168 @@
+CRITICAL - 2026-11-29 21:13:20 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:13:30 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:13:40 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:13:45 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+ERROR - 2026-11-29 21:13:50 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+CRITICAL - 2026-11-29 21:13:53 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:13:55 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+ERROR - 2026-11-29 21:14:00 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+ERROR - 2026-11-29 21:14:05 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+ERROR - 2026-11-29 21:14:10 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+ERROR - 2026-11-29 21:14:15 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=CREATED
+CRITICAL - 2026-11-29 21:14:53 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:14:53 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=PENDING
+CRITICAL - 2026-11-29 21:15:05 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:15:10 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:15:20 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:15:30 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:15:40 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-29 21:15:50 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:15:53 --> MIDTRANS PAMSIMAS-1795961598-9036 purchase=PAMSIMAS-1795961598-9036-1795961622119 status=PENDING
+CRITICAL - 2026-11-29 21:16:00 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:17:59 --> MIDTRANS PAMSIMAS-1795961872-4474 purchase=PAMSIMAS-1795961872-4474-1795961876187 status=PENDING
+CRITICAL - 2026-11-29 21:18:00 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:18:04 --> MIDTRANS PAMSIMAS-1795961872-4474 purchase=PAMSIMAS-1795961872-4474-1795961876187 status=PENDING
+ERROR - 2026-11-29 21:18:08 --> MIDTRANS PAMSIMAS-1795961872-4474 purchase=PAMSIMAS-1795961872-4474-1795961876187 status=PENDING
+CRITICAL - 2026-11-29 21:18:10 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(737): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:18:14 --> MIDTRANS PAMSIMAS-1795961872-4474 purchase=PAMSIMAS-1795961872-4474-1795961876187 status=PENDING
+ERROR - 2026-11-29 21:18:19 --> MIDTRANS PAMSIMAS-1795961872-4474 purchase=PAMSIMAS-1795961872-4474-1795961876187 status=SETTLEMENT
+ERROR - 2026-11-29 21:30:50 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=CREATED
+ERROR - 2026-11-29 21:30:55 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:00 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+CRITICAL - 2026-11-29 21:31:03 --> Trying to access array offset on value of type null
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(739): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:31:05 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:10 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:15 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:20 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:25 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=PENDING
+ERROR - 2026-11-29 21:31:30 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:31:34 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:31:37 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:31:39 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:31:41 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:31:41 --> MIDTRANS PAMSIMAS-1795962643-3877 purchase=PAMSIMAS-1795962643-3877-1795962647014 status=SETTLEMENT
+ERROR - 2026-11-29 21:33:34 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=CREATED
+ERROR - 2026-11-29 21:33:39 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=CREATED
+ERROR - 2026-11-29 21:33:44 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:33:49 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+CRITICAL - 2026-11-29 21:33:53 --> Undefined array key "settlement_time"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(739): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:33:54 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:33:59 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:34:04 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:34:09 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:34:14 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=PENDING
+ERROR - 2026-11-29 21:34:19 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:24 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:29 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:34 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:38 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:43 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:44 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:34:48 --> MIDTRANS PAMSIMAS-1795962806-2956 purchase=PAMSIMAS-1795962806-2956-1795962809917 status=SETTLEMENT
+ERROR - 2026-11-29 21:40:49 --> MIDTRANS PAMSIMAS-1795963242-9206 purchase=PAMSIMAS-1795963242-9206-1795963245205 status=CREATED
+CRITICAL - 2026-11-29 21:40:53 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(739): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-29 21:40:59 --> MIDTRANS PAMSIMAS-1795963242-9206 purchase=PAMSIMAS-1795963242-9206-1795963245205 status=PENDING
+ERROR - 2026-11-29 21:41:03 --> Cek status Midtrans gagal: Koneksi ke Midtrans gagal: Connection timed out after 10000 milliseconds
+ERROR - 2026-11-29 21:41:04 --> MIDTRANS PAMSIMAS-1795963242-9206 purchase=PAMSIMAS-1795963242-9206-1795963245205 status=SETTLEMENT

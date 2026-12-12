@@ -1,0 +1,74 @@
+ERROR - 2025-02-20 20:43:49 --> Table 'pdam_ta.pelanggan' doesn't exist
+CRITICAL - 2025-02-20 20:43:49 --> Table 'pdam_ta.pelanggan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mtransaksi.php(12): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Transaksi.php(21): App\Models\Mtransaksi->getPelanggan()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Transaksi->index()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-20 20:51:05 --> Table 'siades.sistem' doesn't exist
+CRITICAL - 2025-02-20 20:51:05 --> Table 'siades.sistem' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id, a....', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id, a....')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id, a....')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mlog.php(33): CodeIgniter\Database\BaseConnection->query('SELECT a.id, a....')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\BaseController.php(92): App\Models\Mlog->CekLogin('1586930688', '6b25270168a97a2...')
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Sistem.php(6): App\Controllers\BaseController->CekLogin()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(809): App\Controllers\Sistem->__construct()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2025-02-20 20:53:20 --> Table 'siades.menu' doesn't exist
+CRITICAL - 2025-02-20 20:53:20 --> Table 'siades.menu' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id AS ...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id AS ...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id AS ...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mlog.php(43): CodeIgniter\Database\BaseConnection->query('SELECT a.id AS ...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\BaseController.php(130): App\Models\Mlog->CekMenu('001', '000')
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2025-02-20 21:07:14 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+CRITICAL - 2025-02-20 21:07:14 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM j...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM j...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM j...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mmaster.php(308): CodeIgniter\Database\BaseConnection->query('SELECT * FROM j...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Denda.php(21): App\Models\Mmaster->getJenisTagihan()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Denda->index()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Denda))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-20 21:10:51 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+CRITICAL - 2025-02-20 21:10:51 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM j...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM j...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM j...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mmaster.php(308): CodeIgniter\Database\BaseConnection->query('SELECT * FROM j...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Denda.php(21): App\Models\Mmaster->getJenisTagihan()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Denda->index()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Denda))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-20 21:12:28 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+CRITICAL - 2025-02-20 21:12:28 --> Table 'pdam_ta.jenis_tagihan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM j...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM j...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM j...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mmaster.php(308): CodeIgniter\Database\BaseConnection->query('SELECT * FROM j...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fee_admin.php(21): App\Models\Mmaster->getJenisTagihan()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fee_admin->index()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fee_admin))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

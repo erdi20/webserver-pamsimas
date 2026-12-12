@@ -1,0 +1,126 @@
+CRITICAL - 2023-07-10 04:52:05 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:52:10 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423617312 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:52:26 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:52:31 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423617312 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:53:05 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:53:10 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423617256 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:53:26 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:53:31 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423617312 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:53:39 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:53:44 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423616616 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:54:27 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-10 04:54:32 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423617432 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-10 04:55:04 --> Undefined variable: level
+#0 E:\laragon\www\sipega\app\Views\basis.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Basis.php(21): view('basis', Array)
+#5 E:\laragon\www\sipega\app\Controllers\Basis.php(8): App\Controllers\Basis->keseharusnya(Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-10 05:25:38 --> Undefined variable: z
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(77): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 77, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-10 05:26:13 --> Undefined variable: z
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(77): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 77, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-10 21:30:38 --> Undefined variable: namasubkegiata
+#0 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 33, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(207): App\Models\Mgr125->Add(1688999438535, '1688798769737', '1.01.04', 'PROGRAM PENDIDI...', '1.01.04.2.01', 'Pemerataan Kuan...', '1.01.04.2.01.01', 'Perhitungan dan...', '5.1.02.02.01.00...', 'Honorarium Nara...', '1.1.12.01.01.00...', 'Bahan Praktek W...', '5', 'Paket', '514400', '8.1.02.02.01.00...', 'Kontribusi Pend...', '1', 'Orang / Kegiata...', '2000000', '1586930688')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->add()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-10 21:41:27 --> Undefined variable: namasubkegiata
+#0 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 33, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(208): App\Models\Mgr125->Add(1689000087250, '1688798769737', '1.01.04', 'PROGRAM PENDIDI...', '1.01.04.2.01', 'Pemerataan Kuan...', '1.01.04.2.01.01', 'Perhitungan dan...', '5.1.02.02.01.00...', 'Honorarium Nara...', '8.1.02.03.02.04...', '** Pemeliharaan...', '2', 'Titik', '2000000', '8.1.02.03.04.00...', '1 Buah Kistdam ...', '30', 'Bh', '10500', '1586930688')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->add()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

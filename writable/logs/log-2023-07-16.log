@@ -1,0 +1,371 @@
+CRITICAL - 2023-07-16 18:06:22 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(165): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 165, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-16 18:59:26 --> Too few arguments to function App\Models\Mgr125::getUraian(), 0 passed in E:\laragon\www\sipega\app\Controllers\Gr125.php on line 36 and exactly 1 expected
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(36): App\Models\Mgr125->getUraian()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-07-16 19:08:59 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:08:59 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\xA5\xE9Z\xB6(Z')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:10:13 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:10:13 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\xA5\xE9Z\xB6(Z')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:10:22 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:10:22 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:12:20 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:12:20 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:12:26 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:12:26 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:15:42 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:15:42 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:20:14 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:20:14 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:25:54 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:25:54 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:25:57 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:25:57 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:28:31 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:28:31 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:28:35 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:28:35 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:14 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:14 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:16 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:16 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:18 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:18 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:18 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:18 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:19 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:19 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:34:19 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:34:19 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM v...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM v...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM v...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Database\BaseConnection->query('SELECT * FROM v...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:15 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:15 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:18 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:18 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:19 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:19 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:19 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:19 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:20 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:20 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:21 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:21 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-16 19:36:22 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-16 19:36:22 --> Illegal mix of collations (utf8mb4_general_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode, na...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode, na...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode, na...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('SELECT kode, na...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(92): App\Models\Mgr125->getUraian('\x95\xABb')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->jsonanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-16 20:30:42 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(353): CodeIgniter\Model->__call('CariAnggaran', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cekanggaran()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-16 20:31:30 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(353): CodeIgniter\Model->__call('CariAnggaran', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cekanggaran()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2023-07-16 20:35:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '_geser = '1689505491425'' at line 1
+CRITICAL - 2023-07-16 20:35:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '_geser = '1689505491425'' at line 1
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT SUM(volu...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT SUM(volu...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT SUM(volu...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(69): CodeIgniter\Database\BaseConnection->query('SELECT SUM(volu...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(353): App\Models\Mgr125->CariAnggaran('1689505491425')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cekanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-16 20:36:06 --> Undefined property: stdClass::$jumlah
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(358): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 358, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cekanggaran()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-16 20:36:14 --> Undefined property: stdClass::$jumlah
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(358): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 358, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cekanggaran()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

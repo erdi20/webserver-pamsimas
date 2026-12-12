@@ -1,0 +1,52 @@
+ERROR - 2023-06-06 05:25:02 --> Unknown column 'urut' in 'order clause'
+CRITICAL - 2023-06-06 05:25:02 --> Unknown column 'urut' in 'order clause'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 E:\laragon\www\sipega\app\Models\Mrl610.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 E:\laragon\www\sipega\app\Controllers\Rl610.php(26): App\Models\Mrl610->getData()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-06-06 05:25:07 --> Unknown column 'urut' in 'order clause'
+CRITICAL - 2023-06-06 05:25:07 --> Unknown column 'urut' in 'order clause'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 E:\laragon\www\sipega\app\Models\Mrl610.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 E:\laragon\www\sipega\app\Controllers\Rl610.php(26): App\Models\Mrl610->getData()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->json()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-06-06 05:25:49 --> Undefined variable: icon
+#0 E:\laragon\www\sipega\app\Controllers\Rl610.php(39): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 39, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-06-06 05:26:31 --> Undefined variable: nama
+#0 E:\laragon\www\sipega\app\Controllers\Rl610.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-06-06 05:26:35 --> Undefined variable: nama
+#0 E:\laragon\www\sipega\app\Controllers\Rl610.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-06-06 05:26:46 --> Undefined variable: nama
+#0 E:\laragon\www\sipega\app\Controllers\Rl610.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Rl610->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rl610))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

@@ -1,0 +1,29 @@
+CRITICAL - 2023-07-19 08:12:10 --> Cannot use object of type stdClass as array
+#0 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetak()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-07-19 08:14:59 --> Cannot use object of type stdClass as array
+#0 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetak()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-07-19 08:22:43 --> Cannot use object of type stdClass as array
+#0 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetakanggaran()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-07-19 08:48:28 --> Undefined variable: otal
+#0 E:\laragon\www\sipega\app\Views\gr125c.php(159): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 159, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(336): view('gr125c', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetakanggaran()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

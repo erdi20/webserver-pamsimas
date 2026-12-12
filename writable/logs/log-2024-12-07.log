@@ -1,0 +1,8 @@
+CRITICAL - 2024-12-07 13:49:41 --> Creation of dynamic property App\Controllers\Sistem::$mlog is deprecated
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\BaseController.php(85): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Creation of dyn...', 'D:\\laragon\\www\\...', 85)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Sistem.php(6): App\Controllers\BaseController->CekLogin()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(809): App\Controllers\Sistem->__construct()
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

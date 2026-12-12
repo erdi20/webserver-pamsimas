@@ -1,0 +1,154 @@
+CRITICAL - 2023-07-20 08:32:07 --> Undefined variable: idsistem_sistem
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(150): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 150, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr299.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr299')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr299->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-20 09:44:58 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(169): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 169, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr299.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr299')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr299->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2023-07-20 22:46:47 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 22:46:47 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.06.02', '\x9E\xE9e', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 22:46:47 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-20 22:49:07 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 22:49:07 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.06.02', '\x9E\xE9e', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 22:49:07 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-20 22:56:06 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 22:56:06 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.06.02', '\x9E\xE9e', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 22:56:06 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-20 23:09:02 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 23:09:02 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.05.04', '\x9E\xE9e', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 23:09:02 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-20 23:11:02 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 23:11:02 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.06.02', '1.06.02.2.02', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 23:11:02 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-20 23:14:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-20 23:14:17 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_rek...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_rek...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_rek...')
+#3 E:\laragon\www\sipega\app\Models\Mgr299.php(27): CodeIgniter\Database\BaseConnection->query('SELECT kode_rek...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr299.php(172): App\Models\Mgr299->FilterRekening('1.06.02', '1.06.02.2.02', '\x9E\xE9e', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr299->filterrekening()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr299))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-20 23:14:17 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

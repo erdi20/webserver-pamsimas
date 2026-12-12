@@ -1,0 +1,16 @@
+CRITICAL - 2025-05-05 22:24:00 --> Creation of dynamic property App\Controllers\Sistem::$mlog is deprecated
+#0 D:\laragon\www\pamsimas\app\Controllers\BaseController.php(95): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Creation of dyn...', 'D:\\laragon\\www\\...', 95)
+#1 D:\laragon\www\pamsimas\app\Controllers\Sistem.php(6): App\Controllers\BaseController->CekLogin()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(809): App\Controllers\Sistem->__construct()
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-05-05 22:24:30 --> Creation of dynamic property App\Controllers\Sistem::$mlog is deprecated
+#0 D:\laragon\www\pamsimas\app\Controllers\BaseController.php(95): CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Creation of dyn...', 'D:\\laragon\\www\\...', 95)
+#1 D:\laragon\www\pamsimas\app\Controllers\Sistem.php(6): App\Controllers\BaseController->CekLogin()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(809): App\Controllers\Sistem->__construct()
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

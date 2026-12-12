@@ -1,0 +1,256 @@
+CRITICAL - 2025-02-23 00:21:49 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 00:34:24 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 00:34:26 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 00:39:30 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 07:04:11 --> Undefined property: stdClass::$nama
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\ba234.php(63): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 63, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-23 07:07:23 --> Undefined property: stdClass::$nama
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\ba234.php(63): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 63, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-23 11:21:22 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:22:24 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:22:47 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:23:42 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:29:24 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:29:57 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:31:43 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(20): CodeIgniter\Model->__call('getProvinsi', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:31:44 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(20): CodeIgniter\Model->__call('getProvinsi', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:41 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:42 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:42 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:43 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:43 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:33:43 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:34:54 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:43:18 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): CodeIgniter\Model->__call('getKabupaten', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-23 11:44:48 --> Undefined variable: dtprovinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(95): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 95, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(25): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-23 11:45:49 --> Undefined variable: dtkabupaten
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(251): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 251, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(25): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-23 12:53:01 --> Undefined variable: id_kabupaten
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(234): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 234, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->getkec('3506')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-23 12:57:57 --> Undefined variable: id_kabupaten
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(234): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 234, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->getkec('3516')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-23 13:00:01 --> Undefined variable: id_kabupaten
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(234): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 234, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->getkec('3515')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-23 13:01:00 --> Undefined variable: id_kabupaten
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(234): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 234, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->getkec('3515')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

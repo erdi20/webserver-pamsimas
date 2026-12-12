@@ -1,0 +1,67 @@
+ERROR - 2024-11-04 07:49:37 --> Table 'sim-pdam.provinsi' doesn't exist
+CRITICAL - 2024-11-04 07:49:37 --> Table 'sim-pdam.provinsi' doesn't exist
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(37): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-04 07:50:06 --> Unknown column 'nama_provinsi' in 'order clause'
+CRITICAL - 2024-11-04 07:50:06 --> Unknown column 'nama_provinsi' in 'order clause'
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(37): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-04 07:50:08 --> Unknown column 'nama_provinsi' in 'order clause'
+CRITICAL - 2024-11-04 07:50:08 --> Unknown column 'nama_provinsi' in 'order clause'
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(37): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-04 07:51:46 --> Unknown column 'nama_provinsi' in 'order clause'
+CRITICAL - 2024-11-04 07:51:46 --> Unknown column 'nama_provinsi' in 'order clause'
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(37): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-11-04 07:52:47 --> Unknown column 'nama_provinsi' in 'order clause'
+CRITICAL - 2024-11-04 07:52:47 --> Unknown column 'nama_provinsi' in 'order clause'
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(37): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-11-04 08:19:43 --> Too few arguments to function App\Models\Mpelanggan::getProvinsi(), 0 passed in D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php on line 20 and exactly 1 expected
+#0 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(20): App\Models\Mpelanggan->getProvinsi()
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

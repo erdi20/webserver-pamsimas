@@ -1,0 +1,107 @@
+CRITICAL - 2024-03-03 09:12:00 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Bm370.php(54): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 54, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 09:13:29 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Bm370.php(54): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 54, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2024-03-03 09:16:00 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ', tgl_update=NOW(), id_update='1586930688' WHERE id='1709431907'' at line 1
+CRITICAL - 2024-03-03 09:16:00 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ', tgl_update=NOW(), id_update='1586930688' WHERE id='1709431907'' at line 1
+#0 E:\laragon\www\wpos\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE barang_m...', 0)
+#1 E:\laragon\www\wpos\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE barang_m...')
+#2 E:\laragon\www\wpos\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE barang_m...')
+#3 E:\laragon\www\wpos\app\Models\Mbm370.php(27): CodeIgniter\Database\BaseConnection->query('UPDATE barang_m...')
+#4 E:\laragon\www\wpos\app\Controllers\Bm370.php(89): App\Models\Mbm370->Updatex('1709431907', 'Budi', '2024-03-05', '567/hjsn/2024', '1586930688')
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->update()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-03-03 09:16:58 --> Undefined property: stdClass::$nama
+#0 E:\laragon\www\wpos\app\Controllers\Bm370.php(109): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 109, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 14:50:12 --> syntax error, unexpected 'public' (T_PUBLIC)
+#0 E:\laragon\www\wpos\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\wpos\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\wpos\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-03-03 14:50:45 --> syntax error, unexpected 'public' (T_PUBLIC)
+#0 E:\laragon\www\wpos\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\wpos\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\wpos\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-03-03 19:16:04 --> Undefined property: stdClass::$id_sat
+#0 E:\laragon\www\wpos\app\Controllers\Bm370.php(192): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 192, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->deletebarang()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 19:17:35 --> Undefined property: stdClass::$id_sat
+#0 E:\laragon\www\wpos\app\Controllers\Bm370.php(192): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 192, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Bm370->deletebarang()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Bm370))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 21:31:03 --> Undefined variable: idbarang1
+#0 E:\laragon\www\wpos\app\Controllers\Rp500.php(143): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 143, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Rp500->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rp500))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 21:33:15 --> Undefined variable: idbarang1
+#0 E:\laragon\www\wpos\app\Controllers\Rp500.php(143): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 143, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Rp500->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rp500))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 21:42:37 --> Undefined property: stdClass::$nama
+#0 E:\laragon\www\wpos\app\Controllers\Ka556.php(52): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 52, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Ka556->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ka556))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-03 21:42:46 --> Undefined property: stdClass::$nama
+#0 E:\laragon\www\wpos\app\Controllers\Ka556.php(52): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 52, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Ka556->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ka556))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2024-03-03 23:26:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Lotong','5000','','001',0,'0',NOW(),'0000-00-00','1586930688','')' at line 1
+CRITICAL - 2024-03-03 23:26:31 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Lotong','5000','','001',0,'0',NOW(),'0000-00-00','1586930688','')' at line 1
+#0 E:\laragon\www\wpos\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO bar...', 0)
+#1 E:\laragon\www\wpos\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO bar...')
+#2 E:\laragon\www\wpos\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO bar...')
+#3 E:\laragon\www\wpos\app\Models\Mbr200.php(32): CodeIgniter\Database\BaseConnection->query('INSERT INTO bar...')
+#4 E:\laragon\www\wpos\app\Controllers\Sistem.php(74): App\Models\Mbr200->Add('brg1709483279', 'Lulur Bedda' Lo...', '5000', '', '001', '0', '1586930688')
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Sistem->setpass()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistem))
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

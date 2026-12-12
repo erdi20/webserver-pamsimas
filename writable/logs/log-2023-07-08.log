@@ -1,0 +1,54 @@
+CRITICAL - 2023-07-08 05:58:30 --> Undefined property: stdClass::$nama_kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(109): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 109, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filterkepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-08 06:00:25 --> Undefined property: stdClass::$nama_kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(109): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 109, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filterkepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-08 14:33:54 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(163): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 163, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-08 14:34:58 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(163): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 163, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-08 14:35:35 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(163): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 163, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-08 14:37:03 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(163): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 163, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-08 14:39:58 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(165): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 165, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr125')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr125->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

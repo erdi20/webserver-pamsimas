@@ -1,0 +1,30 @@
+CRITICAL - 2026-11-11 21:17:05 --> Invalid file: layout/header.php
+#0 /home/webin813/public_html/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+#1 /home/webin813/public_html/system/Common.php(1089): CodeIgniter\View\View->render()
+#2 /home/webin813/public_html/app/Controllers/ApiPublic.php(376): view()
+#3 /home/webin813/public_html/app/Controllers/ApiPublic.php(396): App\Controllers\ApiPublic->tampil()
+#4 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->beritaAdmin()
+#5 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-11 21:44:51 --> Invalid file: layout/header.php
+#0 /home/webin813/public_html/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+#1 /home/webin813/public_html/system/Common.php(1089): CodeIgniter\View\View->render()
+#2 /home/webin813/public_html/app/Controllers/ApiPublic.php(376): view()
+#3 /home/webin813/public_html/app/Controllers/ApiPublic.php(395): App\Controllers\ApiPublic->tampil()
+#4 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->beritaAdmin()
+#5 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-11 22:01:50 --> Invalid file: layout/header.php
+#0 /home/webin813/public_html/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+#1 /home/webin813/public_html/system/Common.php(1089): CodeIgniter\View\View->render()
+#2 /home/webin813/public_html/app/Controllers/ApiPublic.php(376): view()
+#3 /home/webin813/public_html/app/Controllers/ApiPublic.php(395): App\Controllers\ApiPublic->tampil()
+#4 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->beritaAdmin()
+#5 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}

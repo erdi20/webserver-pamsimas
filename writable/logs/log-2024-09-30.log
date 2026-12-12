@@ -1,0 +1,91 @@
+CRITICAL - 2024-09-30 09:28:13 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:29:44 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:40:05 --> Unclosed '{' on line 34
+#0 D:\laragon\www\pdam\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\laragon\\www\\...')
+#1 D:\laragon\www\pdam\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(3): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 D:\laragon\www\pdam\system\Autoloader\Autoloader.php(264): include_once('D:\\laragon\\www\\...')
+#4 D:\laragon\www\pdam\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\laragon\\www\\...')
+#5 D:\laragon\www\pdam\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#7 D:\laragon\www\pdam\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#8 D:\laragon\www\pdam\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#9 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2024-09-30 09:42:23 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:48:40 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:48:47 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:48:53 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 09:54:07 --> Too few arguments to function App\Controllers\BaseController::CekLogin2(), 1 passed in D:\laragon\www\pdam\app\Controllers\Pelanggan.php on line 7 and exactly 2 expected
+#0 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('pelanggan')
+#1 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-09-30 10:00:48 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-09-30 10:29:31 --> Too few arguments to function App\Controllers\BaseController::CekLogin2(), 1 passed in D:\laragon\www\pdam\app\Controllers\Pelanggan.php on line 7 and exactly 2 expected
+#0 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form')
+#1 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-09-30 10:29:59 --> Undefined variable $idsistem_sistem
+#0 D:\laragon\www\pdam\app\Controllers\BaseController.php(115): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 115)
+#1 D:\laragon\www\pdam\app\Controllers\Pelanggan.php(7): App\Controllers\BaseController->CekLogin2('form', 'pelanggan')
+#2 D:\laragon\www\pdam\system\CodeIgniter.php(809): App\Controllers\Pelanggan->__construct()
+#3 D:\laragon\www\pdam\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 D:\laragon\www\pdam\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pdam\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

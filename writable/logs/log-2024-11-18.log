@@ -1,0 +1,206 @@
+CRITICAL - 2024-11-18 00:13:14 --> Undefined property: stdClass::$no_pelanggan
+#0 D:\laragon\www\pdam_ta\app\Views\transaksi.php(98): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 98, Array)
+#1 D:\laragon\www\pdam_ta\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\pdam_ta\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\pdam_ta\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\pdam_ta\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(23): view('basis', Array)
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->index()
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#8 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-11-18 00:41:03 --> Undefined variable: response
+#0 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(106): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 106, Array)
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->getSambunganByPelanggan()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-18 00:42:09 --> Undefined variable: response
+#0 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(106): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 106, Array)
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->getSambunganByPelanggan()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-18 00:43:04 --> Undefined variable: response
+#0 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(106): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 106, Array)
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->getSambunganByPelanggan()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-11-18 00:59:34 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(111): CodeIgniter\Model->__call('getPost', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 01:00:03 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(111): CodeIgniter\Model->__call('getPost', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 01:02:36 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(111): CodeIgniter\Model->__call('getPost', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:16:12 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:20:51 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:22:33 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:22:46 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:22:50 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:28:50 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:29:51 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(120): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:38:45 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(120): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:39:29 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 07:43:21 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(119): CodeIgniter\Model->__call('getSambunganDat...', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-11-18 08:23:40 --> Unknown column 'meter_awal' in 'field list'
+ERROR - 2024-11-18 08:37:19 --> Unknown column 'meter_awal' in 'field list'
+ERROR - 2024-11-18 08:37:21 --> Unknown column 'meter_awal' in 'field list'
+ERROR - 2024-11-18 08:37:26 --> Unknown column 'meter_awal' in 'field list'
+ERROR - 2024-11-18 08:37:28 --> Unknown column 'meter_awal' in 'field list'
+ERROR - 2024-11-18 08:37:44 --> Unknown column 'meter_awal' in 'field list'
+CRITICAL - 2024-11-18 08:39:11 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(129): CodeIgniter\Model->__call('getDendaData', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 08:39:28 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(129): CodeIgniter\Model->__call('getDendaData', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-11-18 08:49:30 --> Class 'App\Models\TransaksiModel' not found
+#0 D:\laragon\www\pdam_ta\system\CodeIgniter.php(809): App\Controllers\Transaksi->__construct()
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2024-11-18 08:50:01 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(124): CodeIgniter\Model->__call('getDendaData', Array)
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2024-11-18 08:56:27 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 09:32:35 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 10:02:30 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 10:06:34 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 10:06:42 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 10:07:36 --> Unknown column 'tarif1' in 'field list'
+ERROR - 2024-11-18 10:11:03 --> Unknown column 'nominal' in 'field list'
+CRITICAL - 2024-11-18 10:12:05 --> Too few arguments to function App\Models\Mtransaksi::getDendaData(), 1 passed in D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php on line 145 and exactly 2 expected
+#0 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(145): App\Models\Mtransaksi->getDendaData('01')
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2024-11-18 10:14:11 --> Unknown column 'nominal' in 'field list'
+ERROR - 2024-11-18 10:14:55 --> Unknown column 'nominal' in 'field list'
+ERROR - 2024-11-18 10:14:58 --> Unknown column 'nominal' in 'field list'

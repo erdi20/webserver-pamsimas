@@ -1,0 +1,87 @@
+CRITICAL - 2025-03-05 10:45:53 --> Undefined property: stdClass::$nama_provinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(82): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 82, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-05 11:00:49 --> Undefined variable: desa
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mpe190.php(32): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 32, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(153): App\Models\Mpe190->Add1(1741147249, 'MUHAMMAD ULYA A...', 'JOMBANG', '2019-10-21', 'Laki-Laki', '351719211019000...', '081777', '', '', '014', '004', 'DN000001', 'Y', '', '1586930688')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->add1()
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-05 11:03:38 --> Undefined variable: desa
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mpe190.php(32): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 32, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(153): App\Models\Mpe190->Add1(1741147418, 'MUHAMMAD ULYA A...', 'JOMBANG', '2019-10-21', 'Laki-Laki', '351719211019000...', '081555', '', '', '014', '004', 'DN000001', 'Y', '', '1586930688')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->add1()
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-05 11:09:50 --> Undefined variable: dtprovinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(330): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 330, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-05 11:16:00 --> Undefined variable: dtprov
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(191): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 191, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-05 11:23:10 --> Undefined variable: dtprovinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(191): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 191, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-05 11:41:40 --> Undefined property: stdClass::$Kode_Dusun
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(100): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 100, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-03-05 12:15:16 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'D:\\laragon\\www\\...', 126, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(126): sprintf('{"kode":"01","p...', 'MUHAMMAD ULYA A...', 'JOMBANG', '2019-10-21', 'Laki-Laki', '351719211019000...', '082228390890', '', '', '014', '004', 'DN000001', 'Y', '')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->filter()
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-05 12:19:09 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'D:\\laragon\\www\\...', 126, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(126): sprintf('{"kode":"01","p...', 'MUHAMMAD ULYA A...', 'JOMBANG', '2019-10-21', 'Laki-Laki', '351719211019000...', '082228390890', '', '', '014', '004', 'DN000001', 'Y', '')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->filter()
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

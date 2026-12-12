@@ -1,0 +1,68 @@
+CRITICAL - 2024-12-26 06:04:14 --> Cannot declare class App\Models\Mtarif, because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-12-26 06:04:44 --> Declaration of App\Models\Mconfig::Update($id, $nilai, $keterangan, $idlogin) must be compatible with CodeIgniter\Model::update($id = null, $data = null): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-12-26 06:05:05 --> Declaration of App\Models\Mconfig::Update($id, $nilai, $keterangan, $idlogin) must be compatible with CodeIgniter\Model::update($id = null, $data = null): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2024-12-26 06:07:00 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(71): CodeIgniter\Model->__call('FilterConfig', Array)
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->add()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-12-26 06:07:16 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(71): CodeIgniter\Model->__call('FilterConfig', Array)
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->add()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-12-26 06:09:47 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(71): CodeIgniter\Model->__call('FilterConfig', Array)
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->add()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-12-26 06:09:59 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(71): CodeIgniter\Model->__call('FilterConfig', Array)
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->add()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2024-12-26 06:16:32 --> Undefined variable $k
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 56)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->filter()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-12-26 06:20:12 --> Undefined variable $jtagihan
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 62)
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->filter()
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-12-26 06:21:36 --> CodeIgniter\BaseModel::transformDataToArray(): Return value must be of type array, string returned
+#0 D:\laragon\www\ta_wahyuadi\pdam_ta\system\BaseModel.php(832): CodeIgniter\BaseModel->transformDataToArray('kkkkok', 'update')
+#1 D:\laragon\www\ta_wahyuadi\pdam_ta\system\Model.php(651): CodeIgniter\BaseModel->update(Array, 'kkkkok')
+#2 D:\laragon\www\ta_wahyuadi\pdam_ta\app\Controllers\Config.php(88): CodeIgniter\Model->update('002', 'kkkkok', 'ok', '1586930688')
+#3 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Config->update()
+#4 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Config))
+#5 D:\laragon\www\ta_wahyuadi\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

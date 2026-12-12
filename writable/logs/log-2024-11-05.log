@@ -1,0 +1,20 @@
+CRITICAL - 2024-11-05 11:32:35 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(130): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\system\BaseModel.php(523): CodeIgniter\Model->doFind(true, '01')
+#3 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(69): CodeIgniter\BaseModel->find('01')
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2024-11-05 11:53:21 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\pdam_ta\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\pdam_ta\system\Model.php(130): CodeIgniter\Model->builder()
+#2 D:\laragon\www\pdam_ta\system\BaseModel.php(523): CodeIgniter\Model->doFind(true, '01')
+#3 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(69): CodeIgniter\BaseModel->find('01')
+#4 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->generateTagihan()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}

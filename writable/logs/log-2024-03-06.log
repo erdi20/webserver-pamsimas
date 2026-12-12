@@ -1,0 +1,6 @@
+CRITICAL - 2024-03-06 09:14:46 --> Class 'App\Models\Mst600' not found
+#0 E:\laragon\www\ci4_sample\system\CodeIgniter.php(810): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#1 E:\laragon\www\ci4_sample\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 E:\laragon\www\ci4_sample\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\ci4_sample\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}

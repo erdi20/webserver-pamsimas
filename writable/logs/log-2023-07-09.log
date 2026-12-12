@@ -1,0 +1,76 @@
+CRITICAL - 2023-07-09 05:37:38 --> syntax error, unexpected '[', expecting variable (T_VARIABLE) or '{' or '$'
+#0 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-09 05:37:56 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(34): CodeIgniter\Model->__call('FilterProgram', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-09 05:38:05 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(34): CodeIgniter\Model->__call('FilterProgram', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-09 05:39:54 --> Undefined variable: dtprogram
+#0 E:\laragon\www\sipega\app\Views\gr125.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(160): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr125.php(35): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-07-09 05:40:51 --> Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'sipega.v_rule.program' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+CRITICAL - 2023-07-09 05:40:51 --> Expression #2 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'sipega.v_rule.program' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_pro...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_pro...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_pro...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(7): CodeIgniter\Database\BaseConnection->query('SELECT kode_pro...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(34): App\Models\Mgr125->FilterProgram('1.01.2.22.0.00....', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-09 05:52:58 --> Undefined variable: program
+#0 E:\laragon\www\sipega\app\Views\gr125.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 64, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(160): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr125.php(35): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-09 05:53:24 --> Undefined variable: dtxopd
+#0 E:\laragon\www\sipega\app\Views\gr125.php(181): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 181, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(160): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr125.php(35): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

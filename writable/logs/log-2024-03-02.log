@@ -1,0 +1,56 @@
+CRITICAL - 2024-03-02 16:40:51 --> Undefined property: App\Controllers\Br200::$mbr200
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(27): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 27, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->json()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 16:42:59 --> Undefined property: App\Controllers\Br200::$mbr200
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(27): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 27, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->json()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:40:19 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:40:29 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(59): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 59, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:42:47 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(122): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 122, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:42:58 --> Undefined variable: k
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(122): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 122, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:43:34 --> Undefined variable: stokmin
+#0 E:\laragon\www\wpos\app\Controllers\Br200.php(133): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 133, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Br200->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Br200))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-02 18:53:05 --> Undefined variable: menu
+#0 E:\laragon\www\wpos\app\Controllers\Fo110.php(142): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 142, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Fo110->delete()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fo110))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

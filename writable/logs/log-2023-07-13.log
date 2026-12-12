@@ -1,0 +1,29 @@
+ERROR - 2023-07-13 03:46:01 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+CRITICAL - 2023-07-13 03:46:01 --> Illegal mix of collations (latin1_swedish_ci,IMPLICIT) and (utf8mb3_general_ci,COERCIBLE) for operation 'like'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT kode_sub...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT kode_sub...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT kode_sub...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(22): CodeIgniter\Database\BaseConnection->query('SELECT kode_sub...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(119): App\Models\Mgr125->FilterSubkegiatan('1.01.01', '\x9E\xE9e', '1.01.2.22.0.00....', '2023')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->filtersubkegiatan()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-13 03:46:01 --> Uncaught CodeIgniter\Format\Exceptions\FormatException: Failed to parse json string, error: "Malformed UTF-8 characters, possibly incorrectly encoded". in E:\laragon\www\sipega\system\Format\JSONFormatter.php:41
+Stack trace:
+#0 E:\laragon\www\sipega\system\Format\JSONFormatter.php(41): CodeIgniter\Format\Exceptions\FormatException::forInvalidJSON('Malformed UTF-8...')
+#1 E:\laragon\www\sipega\system\API\ResponseTrait.php(341): CodeIgniter\Format\JSONFormatter->format(Array)
+#2 E:\laragon\www\sipega\system\API\ResponseTrait.php(99): CodeIgniter\Debug\Exceptions->format(Array)
+#3 E:\laragon\www\sipega\system\Debug\Exceptions.php(115): CodeIgniter\Debug\Exceptions->respond(Array, 500)
+#4 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(mysqli_sql_exception))
+#5 {main}
+  thrown
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-13 05:56:24 --> Cannot redeclare App\Models\Mgr125::Updatex()
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-13 05:56:55 --> Cannot redeclare App\Models\Mgr125::Updatex()
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}

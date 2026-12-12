@@ -1,0 +1,33 @@
+CRITICAL - 2026-09-25 10:19:22 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-25 10:19:25 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-25 10:20:59 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-25 10:41:31 --> Invalid file: layout_utama.php
+#0 /home/webin813/public_html/system/View/View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+#1 /home/webin813/public_html/system/Common.php(1089): CodeIgniter\View\View->render()
+#2 /home/webin813/public_html/app/Controllers/AdminLaporan.php(27): view()
+#3 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\AdminLaporan->index()
+#4 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

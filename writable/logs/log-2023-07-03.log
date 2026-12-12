@@ -1,0 +1,132 @@
+CRITICAL - 2023-07-03 04:42:37 --> Undefined property: stdClass::$no_surat
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 30, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 04:42:52 --> Undefined property: stdClass::$no_surat
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 30, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:28:11 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:28:47 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:30:52 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:31:09 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:32:53 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:33:27 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:34:59 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 05:35:42 --> Undefined offset: 1
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->add()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 06:17:31 --> Undefined variable: k
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(57): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 57, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 08:52:43 --> Undefined variable: kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(111): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 111, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->update()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 08:53:01 --> Undefined variable: kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(111): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 111, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->update()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 14:54:51 --> Undefined variable: k
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(134): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 134, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 14:55:57 --> Undefined variable: k
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(134): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 134, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 14:56:37 --> Undefined variable: nip
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(149): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 149, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-03 17:26:38 --> syntax error, unexpected '$dtisi' (T_VARIABLE)
+#0 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-03 17:27:03 --> syntax error, unexpected '$dtisi' (T_VARIABLE)
+#0 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}

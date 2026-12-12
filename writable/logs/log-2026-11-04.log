@@ -1,0 +1,52 @@
+CRITICAL - 2026-11-04 18:12:09 --> Undefined variable $idsistem_sistem
+#0 /home/webin813/public_html/app/Controllers/BaseController.php(138): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/AdminLaporan.php(15): App\Controllers\BaseController->CekLogin2()
+#2 /home/webin813/public_html/system/CodeIgniter.php(809): App\Controllers\AdminLaporan->__construct()
+#3 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-11-04 18:14:31 --> Undefined variable $idsistem_sistem
+#0 /home/webin813/public_html/app/Controllers/BaseController.php(141): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/AdminLaporan.php(15): App\Controllers\BaseController->CekLogin2()
+#2 /home/webin813/public_html/system/CodeIgniter.php(809): App\Controllers\AdminLaporan->__construct()
+#3 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-11-04 18:19:13 --> Undefined variable $laporan
+#0 /home/webin813/public_html/app/Views/admin_laporan.php(29): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Views/basis.php(163): include('...')
+#2 /home/webin813/public_html/system/View/View.php(210): include('...')
+#3 /home/webin813/public_html/system/View/View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 /home/webin813/public_html/system/Common.php(1089): CodeIgniter\View\View->render()
+#5 /home/webin813/public_html/app/Controllers/AdminLaporan.php(39): view()
+#6 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\AdminLaporan->index()
+#7 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#8 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#9 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-11-04 18:39:08 --> Undefined variable $idsistem_sistem
+#0 /home/webin813/public_html/app/Controllers/BaseController.php(141): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/AdminLaporan.php(10): App\Controllers\BaseController->CekLogin2()
+#2 /home/webin813/public_html/system/CodeIgniter.php(809): App\Controllers\AdminLaporan->__construct()
+#3 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-11-04 18:39:10 --> Undefined variable $idsistem_sistem
+#0 /home/webin813/public_html/app/Controllers/BaseController.php(141): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/AdminLaporan.php(10): App\Controllers\BaseController->CekLogin2()
+#2 /home/webin813/public_html/system/CodeIgniter.php(809): App\Controllers\AdminLaporan->__construct()
+#3 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-11-04 18:39:32 --> Undefined variable $idsistem_sistem
+#0 /home/webin813/public_html/app/Controllers/BaseController.php(141): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/AdminLaporan.php(10): App\Controllers\BaseController->CekLogin2()
+#2 /home/webin813/public_html/system/CodeIgniter.php(809): App\Controllers\AdminLaporan->__construct()
+#3 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

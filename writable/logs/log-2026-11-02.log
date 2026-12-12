@@ -1,0 +1,12 @@
+ERROR - 2026-11-02 22:41:27 --> Unknown column 'id_pelanggan' in 'where clause'
+CRITICAL - 2026-11-02 22:41:27 --> Unknown column 'id_pelanggan' in 'where clause'
+#0 /home/webin813/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/webin813/public_html/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/webin813/public_html/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/webin813/public_html/app/Models/PelangganModel.php(27): CodeIgniter\Database\BaseConnection->query()
+#4 /home/webin813/public_html/app/Controllers/ApiPublic.php(201): App\Models\PelangganModel->getTagihanPelanggan()
+#5 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->getTagihan()
+#6 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

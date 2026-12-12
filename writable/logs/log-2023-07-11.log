@@ -1,0 +1,259 @@
+CRITICAL - 2023-07-11 03:57:57 --> Undefined variable: namasubkegiata
+#0 E:\laragon\www\sipega\app\Models\Mgr125.php(33): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 33, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr125.php(208): App\Models\Mgr125->Add(1689022677589, '1688798769737', '1.01.04', 'PROGRAM PENDIDI...', '1.01.04.2.01', 'Pemerataan Kuan...', '1.01.04.2.01.01', 'Perhitungan dan...', '5.1.02.01.01.00...', 'Belanja Makanan...', '8.1.02.04.01.00...', 'Biaya Kegiatan ...', '2', 'Orang / Acara', '570000', '8.1.02.04.01.00...', 'Biaya Kegiatan ...', '3', 'Orang / Acara', '963000', '1586930688')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->add()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2023-07-11 03:58:45 --> Column count doesn't match value count at row 1
+CRITICAL - 2023-07-11 03:58:45 --> Column count doesn't match value count at row 1
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO ges...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO ges...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO ges...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(34): CodeIgniter\Database\BaseConnection->query('INSERT INTO ges...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(208): App\Models\Mgr125->Add(1689022725490, '1688798769737', '1.01.04', 'PROGRAM PENDIDI...', '1.01.04.2.01', 'Pemerataan Kuan...', '1.01.04.2.01.01', 'Perhitungan dan...', '5.1.02.01.01.00...', 'Belanja Makanan...', '8.1.02.04.01.00...', 'Biaya Kegiatan ...', '2', 'Orang / Acara', '570000', '8.1.02.04.01.00...', 'Biaya Kegiatan ...', '3', 'Orang / Acara', '963000', '1586930688')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->add()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-11 04:43:54 --> Cannot redeclare App\Models\Mgr125::getData()
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 04:44:25 --> Undefined variable: idodokumen
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(45): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 45, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-11 04:44:40 --> Undefined variable: idodokumen
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(45): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 45, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-11 04:44:57 --> Undefined variable: id
+#0 E:\laragon\www\sipega\app\Controllers\Gr125.php(71): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 71, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-11 06:16:13 --> Undefined property: App\Controllers\Gr123::$Mgr123
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(249): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 249, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetak()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-11 10:29:15 --> Call to undefined function int()
+#0 E:\laragon\www\sipega\app\Helpers\custom_function_helper.php(108): TerjemahBulan('07')
+#1 E:\laragon\www\sipega\app\Views\gr123c.php(30): tglindo2('2023-07-06')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr123c', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr123.php(250): view('gr123c', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetak()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-11 10:30:19 --> Call to undefined function int()
+#0 E:\laragon\www\sipega\app\Views\gr123c.php(30): tglindo2('2023-07-06')
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr123c', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(250): view('gr123c', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->cetak()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-11 14:00:25 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:00:34 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609000 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:00:58 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:01:05 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609000 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:01:19 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:01:27 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423608944 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:03:01 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:03:10 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423608944 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:05:00 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:05:07 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609760 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:06:41 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:06:48 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609048 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:07:26 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:07:34 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609664 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:08:04 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:08:21 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-11 14:08:28 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 423609760 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2023-07-11 14:08:43 --> syntax error, unexpected 'cetak' (T_STRING), expecting ';' or ','
+#0 E:\laragon\www\sipega\system\View\View.php(210): include()
+#1 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 E:\laragon\www\sipega\app\Controllers\Gr125.php(37): view('basis', Array)
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->index()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-07-11 14:10:26 --> Expression #1 of ORDER BY clause is not in GROUP BY clause and contains nonaggregated column 'sipega.a.kode_program' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+CRITICAL - 2023-07-11 14:10:26 --> Expression #1 of ORDER BY clause is not in GROUP BY clause and contains nonaggregated column 'sipega.a.kode_program' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.nama_p...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.nama_p...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.nama_p...')
+#3 E:\laragon\www\sipega\app\Models\Mgr125.php(45): CodeIgniter\Database\BaseConnection->query('SELECT a.nama_p...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(321): App\Models\Mgr125->Filter('1688798769737')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-11 14:11:00 --> syntax error, unexpected end of file
+#0 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#1 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(323): view('gr125c', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-11 14:11:46 --> syntax error, unexpected end of file
+#0 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#1 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(323): view('gr125c', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-11 14:12:17 --> syntax error, unexpected end of file
+#0 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#1 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#2 E:\laragon\www\sipega\app\Controllers\Gr125.php(323): view('gr125c', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-11 14:12:46 --> Undefined variable: dt
+#0 E:\laragon\www\sipega\app\Views\gr125c.php(4): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 4, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(323): view('gr125c', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-11 14:12:55 --> Undefined property: stdClass::$id
+#0 E:\laragon\www\sipega\app\Views\gr125c.php(5): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 5, Array)
+#1 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('gr125c', Array, true)
+#4 E:\laragon\www\sipega\app\Controllers\Gr125.php(323): view('gr125c', Array)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr125->cetak()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr125))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

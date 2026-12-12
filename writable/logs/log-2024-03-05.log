@@ -1,0 +1,49 @@
+CRITICAL - 2024-03-05 03:06:03 --> Undefined variable: nama
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(41): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 41, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->json()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:34:41 --> Undefined variable: hariini
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(29): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 29, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->json()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:35:18 --> Undefined variable: hariini
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(29): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 29, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->json()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:46:21 --> Undefined property: stdClass::$nama
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(66): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 66, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:46:29 --> Undefined property: stdClass::$nama
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(66): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 66, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:47:00 --> Undefined variable: nama
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-05 03:47:12 --> Undefined variable: nama
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->filter()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

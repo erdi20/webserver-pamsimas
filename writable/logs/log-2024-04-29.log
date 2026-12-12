@@ -1,0 +1,11 @@
+ERROR - 2024-04-29 13:12:54 --> Error connecting to the database: Unknown database 'ci4'
+CRITICAL - 2024-04-29 13:12:54 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'ci4'
+#0 C:\laragon\www\ci4_sample\system\Database\BaseConnection.php(577): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\laragon\www\ci4_sample\app\Models\Mlog.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM a...')
+#2 C:\laragon\www\ci4_sample\app\Controllers\Sistem.php(17): App\Models\Mlog->Login('admin', '6b25270168a97a2...')
+#3 C:\laragon\www\ci4_sample\system\CodeIgniter.php(832): App\Controllers\Sistem->Login()
+#4 C:\laragon\www\ci4_sample\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistem))
+#5 C:\laragon\www\ci4_sample\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\ci4_sample\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

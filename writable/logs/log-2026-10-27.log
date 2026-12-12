@@ -1,0 +1,75 @@
+CRITICAL - 2026-10-27 12:17:44 --> Unmatched '}'
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-10-27 12:19:44 --> Unmatched '}'
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-10-27 12:36:45 --> str_replace(): Passing null to parameter #3 ($subject) of type array|string is deprecated
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Helpers/custom_function_helper.php(43): str_replace()
+#2 /home/webin813/public_html/app/Controllers/Sistem.php(15): antiSQLi()
+#3 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\Sistem->Login()
+#4 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+ERROR - 2026-10-27 20:54:28 --> Unknown column 'device_id' in 'where clause'
+CRITICAL - 2026-10-27 20:54:28 --> Unknown column 'device_id' in 'where clause'
+#0 /home/webin813/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/webin813/public_html/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/webin813/public_html/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/webin813/public_html/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#4 /home/webin813/public_html/app/Controllers/ApiPublic.php(59): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->getPengaduan()
+#6 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2026-10-27 20:54:59 --> Unknown column 'device_id' in 'where clause'
+CRITICAL - 2026-10-27 20:54:59 --> Unknown column 'device_id' in 'where clause'
+#0 /home/webin813/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/webin813/public_html/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/webin813/public_html/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/webin813/public_html/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#4 /home/webin813/public_html/app/Controllers/ApiPublic.php(59): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->getPengaduan()
+#6 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2026-10-27 20:56:06 --> Unknown column 'device_id' in 'where clause'
+CRITICAL - 2026-10-27 20:56:06 --> Unknown column 'device_id' in 'where clause'
+#0 /home/webin813/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/webin813/public_html/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/webin813/public_html/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/webin813/public_html/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#4 /home/webin813/public_html/app/Controllers/ApiPublic.php(59): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->getPengaduan()
+#6 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2026-10-27 20:59:19 --> Unknown column 'device_id' in 'where clause'
+CRITICAL - 2026-10-27 20:59:19 --> Unknown column 'device_id' in 'where clause'
+#0 /home/webin813/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query()
+#1 /home/webin813/public_html/system/Database/BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 /home/webin813/public_html/system/Database/BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 /home/webin813/public_html/system/Database/BaseBuilder.php(1455): CodeIgniter\Database\BaseConnection->query()
+#4 /home/webin813/public_html/app/Controllers/ApiPublic.php(59): CodeIgniter\Database\BaseBuilder->get()
+#5 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->getPengaduan()
+#6 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#7 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

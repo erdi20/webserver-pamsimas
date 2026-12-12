@@ -1,0 +1,553 @@
+CRITICAL - 2025-02-21 06:28:05 --> Class 'App\Controllers\Mde990' not found
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(810): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2025-02-21 06:29:13 --> Cannot declare class App\Models\Mma890, because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 06:29:51 --> Cannot declare class App\Models\Mma890, because the name is already in use
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 06:45:00 --> include(pe190.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(pe190.p...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(25): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 06:45:05 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 220205056 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 06:55:07 --> include(pe190.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(pe190.p...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(25): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 06:55:12 --> Allowed memory size of 536870912 bytes exhausted (tried to allocate 220205056 bytes)
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 06:55:24 --> include(tr980.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(tr980.p...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Tr980.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 06:58:32 --> include(ba234.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(ba234.p...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(21): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 07:01:10 --> include(jt087.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(jt087.p...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Jt087.php(21): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Jt087->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jt087))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 07:01:20 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(21): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 07:01:41 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(21): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 07:06:03 --> include(sambungan.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(sambung...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Sa340.php(23): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Sa340->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sa340))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-21 07:06:09 --> include(sambungan.php): failed to open stream: No such file or directory
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(sambung...', 'D:\\laragon\\www\\...', 163, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Sa340.php(23): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Sa340->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sa340))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2025-02-21 07:11:50 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 07:11:50 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 07:13:44 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 07:13:44 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 07:13:50 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 07:13:50 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 07:15:02 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 07:15:02 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 07:18:32 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 07:18:32 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-02-21 07:18:49 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 07:19:57 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 08:10:07 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 08:14:34 --> Declaration of App\Models\Mfa210::Update($id, $nama, $nominal, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:18:22 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:18:24 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:36:28 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:36:31 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:36:31 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:36:32 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:37:54 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:37:55 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:37:56 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:37:56 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:40:24 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:40:25 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:40:26 --> Declaration of App\Models\Mfa210::Update($id, $jtagihan, $nominal, $tgl_mulai, $tgl_akhir, $idlogin) must be compatible with CodeIgniter\Model::update($id = NULL, $data = NULL): bool
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+CRITICAL - 2025-02-21 08:45:50 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 08:45:54 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 08:49:31 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 08:52:40 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 08:52:55 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 08:58:57 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 08:58:59 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(22): CodeIgniter\Model->__call('getJenisTagihan', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->index()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 08:59:37 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(31): CodeIgniter\Model->__call('getDataDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->json()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-02-21 09:11:19 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(37): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 37, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 09:11:32 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(37): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 37, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2025-02-21 09:12:00 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:12:00 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:12:22 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:12:22 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:12:31 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:12:31 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:17:44 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:17:44 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:20:54 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:20:54 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:21:46 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:21:46 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:25:03 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 09:25:03 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-02-21 09:27:29 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2025-02-21 09:28:58 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 09:28:58 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:43:35 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 09:43:35 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-02-21 09:49:46 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 09:50:17 --> Undefined variable: x
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(36): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 36, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2025-02-21 09:52:45 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 09:52:45 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:53:47 --> Table 'pdam_ta.config' doesn't exist
+CRITICAL - 2025-02-21 09:53:47 --> Table 'pdam_ta.config' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM c...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM c...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM c...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mco901.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM c...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Co901.php(30): App\Models\Mco901->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Co901->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Co901))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:55:41 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:55:41 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-02-21 09:55:51 --> Table 'pdam_ta.sambungan' doesn't exist
+CRITICAL - 2025-02-21 09:55:51 --> Table 'pdam_ta.sambungan' doesn't exist
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Models\Mba234.php(7): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(29): App\Models\Mba234->getData()
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->json()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-02-21 13:07:21 --> Call to undefined method CodeIgniter\Database\MySQLi\Result::row()
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(59): App\Models\Mpe190->carinik()
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->coba()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 13:07:48 --> Undefined variable: id
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(68): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 68, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->coba()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 13:28:53 --> Undefined property: App\Controllers\Pe190::$input
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 30, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 13:28:53 --> Undefined property: App\Controllers\Pe190::$input
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 30, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 14:00:45 --> Undefined property: App\Controllers\Pe190::$input
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 30, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 14:04:19 --> Undefined property: App\Controllers\Pe190::$input
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 30, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-21 14:04:20 --> Undefined property: App\Controllers\Pe190::$input
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(30): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 30, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

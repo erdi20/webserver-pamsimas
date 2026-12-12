@@ -1,0 +1,112 @@
+CRITICAL - 2026-09-22 20:32:14 --> file_put_contents(/home/webin813/public_html/uploads/laporan/LAP20260922203214423.jpg): Failed to open stream: No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/API/ApiPelapor.php(37): file_put_contents()
+#2 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\API\ApiPelapor->submit_laporan()
+#3 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 20:34:30 --> file_put_contents(/home/webin813/public_html/uploads/laporan/LAP20260922203430636.jpg): Failed to open stream: No such file or directory
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/app/Controllers/API/ApiPelapor.php(37): file_put_contents()
+#2 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\API\ApiPelapor->submit_laporan()
+#3 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:10 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:15 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:40 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:44 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:47 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:05:50 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:07:09 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:07:22 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:07:48 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:08:13 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:09:20 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2026-09-22 21:09:38 --> The action you requested is not allowed.
+#0 /home/webin813/public_html/system/Security/Security.php(289): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+#1 /home/webin813/public_html/system/Filters/CSRF.php(53): CodeIgniter\Security\Security->verify()
+#2 /home/webin813/public_html/system/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before()
+#3 /home/webin813/public_html/system/CodeIgniter.php(393): CodeIgniter\Filters\Filters->run()
+#4 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#5 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

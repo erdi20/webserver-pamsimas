@@ -1,0 +1,94 @@
+CRITICAL - 2025-02-24 11:03:03 --> Undefined variable: no_sambungan
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\ba234.php(64): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 64, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Ba234.php(22): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ba234->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ba234))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-24 18:10:03 --> syntax error, unexpected 'blokgrafik' (T_STRING), expecting ';' or ','
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include()
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Basis.php(21): view('basis', Array)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Basis.php(8): App\Controllers\Basis->keseharusnya(Array)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-02-24 19:59:33 --> Undefined property: stdClass::$Nama_Dusun
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(43): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 43, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-24 19:59:33 --> Undefined property: stdClass::$Nama_Dusun
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(43): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 43, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-24 20:01:09 --> Undefined property: stdClass::$nama_propinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(47): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 47, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-24 20:01:09 --> Undefined property: stdClass::$nama_propinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(47): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 47, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->carinik()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-24 20:44:30 --> Too few arguments to function App\Models\Mpe190::getKab(), 0 passed in D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php on line 21 and exactly 1 expected
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): App\Models\Mpe190->getKab()
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-02-24 21:10:10 --> Undefined property: stdClass::$Nama_propinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(99): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 99, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-24 21:11:39 --> Undefined property: stdClass::$Nama_propinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(99): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 99, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-02-24 21:13:43 --> Undefined property: stdClass::$Nama_propinsi
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\pe190.php(99): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 99, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Pe190.php(21): view('basis', Array)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Pe190->index()
+#7 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pe190))
+#8 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

@@ -1,0 +1,6 @@
+CRITICAL - 2026-11-12 10:39:58 --> Class "App\Models\Mpe199" not found
+#0 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#1 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#3 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}

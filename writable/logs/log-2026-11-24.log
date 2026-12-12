@@ -1,0 +1,1467 @@
+CRITICAL - 2026-11-24 10:39:53 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 10:39:58 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=CREATED
+CRITICAL - 2026-11-24 10:40:00 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 10:40:02 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:08 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:12 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:18 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:22 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:28 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:33 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:38 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:43 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:40:48 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+ERROR - 2026-11-24 10:41:15 --> MIDTRANS PAMSIMAS-1795491590-8305 purchase=PAMSIMAS-1795491590-8305-1795491596651 status=PENDING
+CRITICAL - 2026-11-24 11:05:55 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:05:58 --> MIDTRANS PAMSIMAS-1795493151-3856 purchase=PAMSIMAS-1795493151-3856-1795493154216 status=PENDING
+ERROR - 2026-11-24 11:06:02 --> MIDTRANS PAMSIMAS-1795493151-3856 purchase=PAMSIMAS-1795493151-3856-1795493154216 status=PENDING
+CRITICAL - 2026-11-24 11:06:03 --> Trying to access array offset on value of type null
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:06:07 --> MIDTRANS PAMSIMAS-1795493151-3856 purchase=PAMSIMAS-1795493151-3856-1795493154216 status=PENDING
+ERROR - 2026-11-24 11:06:13 --> MIDTRANS PAMSIMAS-1795493151-3856 purchase=PAMSIMAS-1795493151-3856-1795493154216 status=PENDING
+ERROR - 2026-11-24 11:06:23 --> MIDTRANS PAMSIMAS-1795493151-3856 purchase=PAMSIMAS-1795493151-3856-1795493154216 status=PENDING
+ERROR - 2026-11-24 11:06:27 --> Cek status Midtrans gagal: Koneksi ke Midtrans gagal: Connection timed out after 10001 milliseconds
+CRITICAL - 2026-11-24 11:08:05 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:08:08 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=CREATED
+ERROR - 2026-11-24 11:08:13 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:19 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:23 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:28 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:33 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:38 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:43 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=PENDING
+ERROR - 2026-11-24 11:08:48 --> MIDTRANS PAMSIMAS-1795493282-9063 purchase=PAMSIMAS-1795493282-9063-1795493287290 status=SETTLEMENT
+ERROR - 2026-11-24 11:14:44 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:14:46 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:14:46 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:14:47 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:14:53 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:14:55 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:15:01 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:17:36 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:17:36 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:17:37 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:31:23 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:27 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:32 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:43 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:47 --> Cek status Midtrans gagal: Koneksi ke Midtrans gagal: Connection timed out after 10001 milliseconds
+ERROR - 2026-11-24 11:31:47 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:52 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:31:57 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:02 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:07 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:12 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:17 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:23 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=PENDING
+ERROR - 2026-11-24 11:32:27 --> MIDTRANS PAMSIMAS-1795494676-2264 purchase=PAMSIMAS-1795494676-2264-1795494678739 status=SETTLEMENT
+ERROR - 2026-11-24 11:34:22 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:34:22 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+ERROR - 2026-11-24 11:34:23 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '(CAST(t.nominal1 AS UNSIGNED) + CAST(t.nominal2 AS UNSIGNED) + CAST(t.nominal...' at line 7
+CRITICAL - 2026-11-24 11:36:34 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:36:34 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:36:35 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:36:56 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:37:57 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:38:55 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:38:58 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:38:58 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:39:59 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:00 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:12 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:12 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:41:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:41:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:41:54 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:42:01 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:42:06 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:06 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:15 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:20 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:21 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:23 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:24 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:24 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:25 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:25 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:25 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:27 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:27 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:28 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:28 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:29 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:29 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:42:46 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:42:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:02 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:03 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:08 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:23 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:33 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:38 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:43 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:43:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:03 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:04 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:07 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:23 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:33 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:38 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:43 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:44:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:03 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:04 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:07 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:23 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:33 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:38 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:45:53 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:46:03 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:46:05 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:46:07 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:47:06 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:47:47 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:47:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:47:55 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:47:58 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:48:07 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:48:08 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:48:11 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:48:54 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:02 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:08 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:49:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:16 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:22 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:28 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:48 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:52 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:49:55 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/app/Controllers/API/ApiPetugas.php(13): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\API\ApiPetugas->initController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#6 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2026-11-24 11:50:00 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:09 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:10 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:14 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:16 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:20 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:24 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:25 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:25 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:30 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:40 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:50:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:00 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:10 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:10 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:18 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:20 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:30 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:40 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:51:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:00 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:10 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:11 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:14 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:20 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:30 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:40 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:42 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:45 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:45 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:46 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:52:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:00 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:10 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:12 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:13 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:14 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:15 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:15 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:16 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:17 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:20 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:30 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:40 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:43 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:44 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:45 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:45 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:46 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:53:50 --> syntax error, unexpected variable "$dt", expecting "function" or "const"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 /home/webin813/public_html/app/Controllers/BaseController.php(95): CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#4 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-11-24 11:54:10 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:13 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:15 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:20 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:30 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:40 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-24 11:54:45 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:54:50 --> MIDTRANS PAMSIMAS-1795496046-4538 purchase=PAMSIMAS-1795496046-4538-1795496086035 status=CREATED
+CRITICAL - 2026-11-24 11:54:50 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(668): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:54:54 --> MIDTRANS PAMSIMAS-1795496046-4538 purchase=PAMSIMAS-1795496046-4538-1795496086035 status=PENDING
+ERROR - 2026-11-24 11:54:59 --> MIDTRANS PAMSIMAS-1795496046-4538 purchase=PAMSIMAS-1795496046-4538-1795496086035 status=PENDING
+ERROR - 2026-11-24 11:55:04 --> MIDTRANS PAMSIMAS-1795496046-4538 purchase=PAMSIMAS-1795496046-4538-1795496086035 status=PENDING
+CRITICAL - 2026-11-24 11:57:30 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(682): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 11:57:34 --> MIDTRANS PAMSIMAS-1795496247-6494 purchase=PAMSIMAS-1795496247-6494-1795496250931 status=CREATED
+ERROR - 2026-11-24 11:57:39 --> MIDTRANS PAMSIMAS-1795496247-6494 purchase=PAMSIMAS-1795496247-6494-1795496250931 status=PENDING
+ERROR - 2026-11-24 11:57:49 --> MIDTRANS PAMSIMAS-1795496247-6494 purchase=PAMSIMAS-1795496247-6494-1795496250931 status=PENDING
+ERROR - 2026-11-24 11:57:54 --> Cek status Midtrans gagal: Koneksi ke Midtrans gagal: Connection timed out after 10001 milliseconds
+ERROR - 2026-11-24 12:04:37 --> MIDTRANS PAMSIMAS-1795496671-1098 purchase=PAMSIMAS-1795496671-1098-1795496674032 status=PENDING
+ERROR - 2026-11-24 12:04:42 --> MIDTRANS PAMSIMAS-1795496671-1098 purchase=PAMSIMAS-1795496671-1098-1795496674032 status=PENDING
+ERROR - 2026-11-24 12:04:47 --> MIDTRANS PAMSIMAS-1795496671-1098 purchase=PAMSIMAS-1795496671-1098-1795496674032 status=PENDING
+CRITICAL - 2026-11-24 12:43:39 --> Undefined array key "transaction_status"
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(682): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->cek_polling()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2026-11-24 12:43:41 --> MIDTRANS PAMSIMAS-1795499015-4700 purchase=PAMSIMAS-1795499015-4700-1795499018066 status=CREATED
+ERROR - 2026-11-24 12:43:46 --> MIDTRANS PAMSIMAS-1795499015-4700 purchase=PAMSIMAS-1795499015-4700-1795499018066 status=PENDING
+ERROR - 2026-11-24 12:43:51 --> MIDTRANS PAMSIMAS-1795499015-4700 purchase=PAMSIMAS-1795499015-4700-1795499018066 status=PENDING

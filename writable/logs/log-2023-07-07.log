@@ -1,0 +1,75 @@
+ERROR - 2023-07-07 08:28:22 --> Column 'id' in where clause is ambiguous
+CRITICAL - 2023-07-07 08:28:22 --> Column 'id' in where clause is ambiguous
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 E:\laragon\www\sipega\app\Models\Mgr123.php(26): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(96): App\Models\Mgr123->FilterKepala2('1688560326512')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filterkepala()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-07 08:28:31 --> Column 'id' in where clause is ambiguous
+CRITICAL - 2023-07-07 08:28:31 --> Column 'id' in where clause is ambiguous
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.*, b.n...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.*, b.n...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.*, b.n...')
+#3 E:\laragon\www\sipega\app\Models\Mgr123.php(26): CodeIgniter\Database\BaseConnection->query('SELECT a.*, b.n...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(96): App\Models\Mgr123->FilterKepala2('1688560326512')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filterkepala()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-07 08:52:59 --> syntax error, unexpected 'IdLogin' (T_STRING), expecting ')'
+#0 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\laragon\\www\\...')
+#1 E:\laragon\www\sipega\system\Autoloader\Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers...')
+#3 [internal function]: spl_autoload_call('App\\Controllers...')
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(797): class_exists('\\App\\Controller...', true)
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#8 {main}
+ERROR - 2023-07-07 08:55:03 --> Column 'status' in where clause is ambiguous
+CRITICAL - 2023-07-07 08:55:03 --> Column 'status' in where clause is ambiguous
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT b.id AS ...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT b.id AS ...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT b.id AS ...')
+#3 E:\laragon\www\sipega\app\Models\Mlog.php(53): CodeIgniter\Database\BaseConnection->query('SELECT b.id AS ...')
+#4 E:\laragon\www\sipega\app\Controllers\BaseController.php(147): App\Models\Mlog->CekForm('001', '001')
+#5 E:\laragon\www\sipega\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-07 15:46:19 --> Undefined variable: nip
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->kepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-07 15:46:33 --> Undefined variable: nip
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->kepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-07 15:46:51 --> Undefined variable: nip
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->kepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-07 16:01:43 --> Undefined variable: nip
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(72): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 72, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->kepala()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

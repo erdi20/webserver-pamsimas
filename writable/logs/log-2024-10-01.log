@@ -1,0 +1,43 @@
+CRITICAL - 2024-10-01 08:14:25 --> Undefined variable: dtdusun
+#0 D:\laragon\www\pdam_ta\app\Views\pelanggan.php(122): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 122, Array)
+#1 D:\laragon\www\pdam_ta\app\Views\basis.php(203): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\pdam_ta\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\pdam_ta\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\pdam_ta\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(21): view('basis', Array)
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#8 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-10-01 08:14:52 --> Undefined variable: dtdusun
+#0 D:\laragon\www\pdam_ta\app\Views\pelanggan.php(122): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 122, Array)
+#1 D:\laragon\www\pdam_ta\app\Views\basis.php(203): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\pdam_ta\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\pdam_ta\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\pdam_ta\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(21): view('basis', Array)
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->index()
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#8 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-10-01 10:03:36 --> Undefined property: stdClass::$tempat_lahir
+#0 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(32): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 32, Array)
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->json()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2024-10-01 10:06:14 --> Unknown column 'urut' in 'order clause'
+CRITICAL - 2024-10-01 10:06:14 --> Unknown column 'urut' in 'order clause'
+#0 D:\laragon\www\pdam_ta\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 D:\laragon\www\pdam_ta\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 D:\laragon\www\pdam_ta\app\Models\Mpelanggan.php(7): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(28): App\Models\Mpelanggan->getData()
+#5 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->json()
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}

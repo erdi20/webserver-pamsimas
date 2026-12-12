@@ -1,0 +1,37 @@
+CRITICAL - 2026-10-26 12:10:11 --> syntax error, unexpected single-quoted string ");", expecting ")"
+#0 /home/webin813/public_html/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt()
+#1 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#2 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#3 {main}
+CRITICAL - 2026-10-26 12:10:26 --> syntax error, unexpected single-quoted string ");", expecting ")"
+#0 /home/webin813/public_html/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt()
+#1 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#2 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#3 {main}
+CRITICAL - 2026-10-26 12:10:26 --> syntax error, unexpected single-quoted string ");", expecting ")"
+#0 /home/webin813/public_html/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->tryToRouteIt()
+#1 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#2 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#3 {main}
+CRITICAL - 2026-10-26 13:06:35 --> Class "App\Controllers\ModelPelanggan" not found
+#0 /home/webin813/public_html/system/CodeIgniter.php(810): App\Controllers\BaseController->initController()
+#1 /home/webin813/public_html/system/CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#3 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2026-10-26 13:07:46 --> Undefined property: CodeIgniter\HTTP\Response::$setJSON
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->login()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-10-26 13:10:24 --> syntax error, unexpected token "else"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

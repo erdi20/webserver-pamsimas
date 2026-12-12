@@ -1,0 +1,33 @@
+ERROR - 2026-10-28 09:21:36 --> Unknown column 'device_id' in 'field list'
+ERROR - 2026-10-28 09:27:08 --> Unknown column 'device_id' in 'field list'
+ERROR - 2026-10-28 09:31:32 --> Unknown column 'device_id' in 'field list'
+ERROR - 2026-10-28 09:34:23 --> Unknown column 'device_id' in 'field list'
+ERROR - 2026-10-28 09:40:30 --> Unknown column 'device_id' in 'field list'
+ERROR - 2026-10-28 09:43:39 --> Unknown column 'device_id' in 'field list'
+CRITICAL - 2026-10-28 13:27:15 --> syntax error, unexpected single-quoted string "id_perangkat", expecting "]"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-10-28 13:28:37 --> syntax error, unexpected single-quoted string "id_perangkat", expecting "]"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-10-28 13:30:43 --> syntax error, unexpected single-quoted string "id_perangkat", expecting "]"
+#0 /home/webin813/public_html/system/Autoloader/Autoloader.php(241): CodeIgniter\Autoloader\Autoloader->includeFile()
+#1 /home/webin813/public_html/system/Autoloader/Autoloader.php(219): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+#2 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+#3 /home/webin813/public_html/system/CodeIgniter.php(797): class_exists()
+#4 /home/webin813/public_html/system/CodeIgniter.php(406): CodeIgniter\CodeIgniter->startController()
+#5 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#6 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

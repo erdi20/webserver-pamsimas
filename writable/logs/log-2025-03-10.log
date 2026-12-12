@@ -1,0 +1,197 @@
+CRITICAL - 2025-03-10 09:16:15 --> Call to undefined function App\Controllers\tgl_indo()
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Ta231->json()
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ta231))
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2025-03-10 09:22:49 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'D:\\laragon\\www\\...', 46, Array)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\Fa210.php(46): sprintf('["%s","%s","%s"...', '<button type='b...', 'Reguler', '3000', '01 Jan 2025', '01 Jul 2025')
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\Fa210->json()
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fa210))
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-10 09:27:44 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 09:27:49 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 09:30:47 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 09:30:57 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 09:32:46 --> You must set the database table to be used with your query.
+#0 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 D:\laragon\www\ta_wahyuadi\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 D:\laragon\www\ta_wahyuadi\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 D:\laragon\www\ta_wahyuadi\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 D:\laragon\www\ta_wahyuadi\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 11:49:33 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 11:50:41 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 11:52:47 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 11:55:21 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 12:00:23 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 12:09:02 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 12:11:30 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(127): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 12:12:41 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\De990.php(117): CodeIgniter\Model->__call('CekUseDenda', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\De990->delete()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\De990))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 13:10:41 --> Class "App\Models\Mma890" not found
+#0 C:\laragon\www\pamsimas\system\CodeIgniter.php(810): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#1 C:\laragon\www\pamsimas\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+ERROR - 2025-03-10 13:14:51 --> Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'pamsimas.pamsimas_denda.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+CRITICAL - 2025-03-10 13:14:51 --> Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'pamsimas.pamsimas_denda.id' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by
+#0 C:\laragon\www\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM p...', 0)
+#1 C:\laragon\www\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM p...')
+#2 C:\laragon\www\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM p...')
+#3 C:\laragon\www\pamsimas\app\Models\Mtr980.php(36): CodeIgniter\Database\BaseConnection->query('SELECT * FROM p...')
+#4 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(75): App\Models\Mtr980->cekDenda('2025-02-01')
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#6 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#7 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-03-10 13:23:49 --> You must set the database table to be used with your query.
+#0 C:\laragon\www\pamsimas\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 C:\laragon\www\pamsimas\system\Model.php(722): CodeIgniter\Model->builder()
+#2 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(161): CodeIgniter\Model->__call('getFeeAdmin', Array)
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#5 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2025-03-10 13:34:17 --> Undefined variable $id_sambungan
+#0 C:\laragon\www\pamsimas\app\Models\Mtr980.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\laragon\\www\\...', 80)
+#1 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(170): App\Models\Mtr980->simpanTagihan(1741588457135.0, '1741161134', '01', Array, Array, 0, '12', 10, 2, 0, 0, '8000', '15000', 0, 0, 80000, 30000, 0, 0, Array, Array, '202502', '1586930688')
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-10 13:35:35 --> Undefined variable $id_tarif
+#0 C:\laragon\www\pamsimas\app\Models\Mtr980.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'C:\\laragon\\www\\...', 80)
+#1 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(170): App\Models\Mtr980->simpanTagihan(1741588535763.0, '1741161134', '01', Array, Array, 0, '12', 10, 2, 0, 0, '8000', '15000', 0, 0, 80000, 30000, 0, 0, Array, Array, '202502', '1586930688')
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-10 13:40:39 --> Array to string conversion
+#0 C:\laragon\www\pamsimas\app\Models\Mtr980.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\laragon\\www\\...', 80)
+#1 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(170): App\Models\Mtr980->simpanTagihan(1741588839904.0, '1741161134', Array, '01', Array, Array, 0, '12', 10, 2, 0, 0, '8000', '15000', 0, 0, 80000, 30000, 0, 0, Array, Array, '202502', '1586930688')
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-10 13:47:02 --> Array to string conversion
+#0 C:\laragon\www\pamsimas\app\Models\Mtr980.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string...', 'C:\\laragon\\www\\...', 80)
+#1 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(170): App\Models\Mtr980->simpanTagihan(1741589222709.0, '1741161134', '[{"id":"001","i...', '01', Array, Array, 0, '12', 10, 2, 0, 0, '8000', '15000', 0, 0, 80000, 30000, 0, 0, Array, Array, '202502', '1586930688')
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#4 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-10 13:48:09 --> Too few arguments to function App\Models\Mtr980::simpanTagihan(), 23 passed in C:\laragon\www\pamsimas\app\Controllers\Tr980.php on line 170 and exactly 24 expected
+#0 C:\laragon\www\pamsimas\app\Controllers\Tr980.php(170): App\Models\Mtr980->simpanTagihan(1741589289599.0, '1741161134', '01', Array, Array, 0, '12', 10, 2, 0, 0, '8000', '15000', 0, 0, 80000, 30000, 0, 0, Array, Array, '202502', '1586930688')
+#1 C:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->generate()
+#2 C:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 C:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

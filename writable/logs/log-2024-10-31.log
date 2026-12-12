@@ -1,0 +1,25 @@
+CRITICAL - 2024-10-31 22:29:12 --> Undefined variable $tempat_lahir
+#0 D:\laragon\www\pdam_ta\app\Controllers\Pelanggan.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 60)
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Pelanggan->json()
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pelanggan))
+#3 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-10-31 22:31:39 --> Undefined variable $dttarif
+#0 D:\laragon\www\pdam_ta\app\Views\transaksi.php(76): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined varia...', 'D:\\laragon\\www\\...', 76)
+#1 D:\laragon\www\pdam_ta\app\Views\basis.php(163): include('D:\\laragon\\www\\...')
+#2 D:\laragon\www\pdam_ta\system\View\View.php(210): include('D:\\laragon\\www\\...')
+#3 D:\laragon\www\pdam_ta\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 D:\laragon\www\pdam_ta\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 D:\laragon\www\pdam_ta\app\Controllers\Transaksi.php(24): view('basis', Array)
+#6 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->index()
+#7 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#8 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-10-31 23:15:58 --> Class "App\Controllers\Mtransaksi" not found
+#0 D:\laragon\www\pdam_ta\system\CodeIgniter.php(832): App\Controllers\Transaksi->json()
+#1 D:\laragon\www\pdam_ta\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#2 D:\laragon\www\pdam_ta\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pdam_ta\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}

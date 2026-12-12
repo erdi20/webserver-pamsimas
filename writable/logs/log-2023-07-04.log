@@ -1,0 +1,39 @@
+CRITICAL - 2023-07-04 15:05:04 --> Undefined property: stdClass::$kode_opd
+#0 E:\laragon\www\sipega\app\Controllers\Kd827.php(62): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 62, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-04 15:05:18 --> Undefined property: stdClass::$kode_opd
+#0 E:\laragon\www\sipega\app\Controllers\Kd827.php(62): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 62, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-04 15:05:23 --> Undefined property: stdClass::$kode_opd
+#0 E:\laragon\www\sipega\app\Controllers\Kd827.php(62): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 62, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-04 19:26:56 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Od891.php(20): CodeIgniter\Model->__call('getPangkat', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Od891->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Od891))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-04 19:27:03 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Od891.php(20): CodeIgniter\Model->__call('getPangkat', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Od891->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Od891))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}

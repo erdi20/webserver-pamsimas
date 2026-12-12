@@ -1,0 +1,191 @@
+CRITICAL - 2023-07-05 08:22:43 --> Undefined variable: kepalax
+#0 E:\laragon\www\sipega\app\Views\gr123.php(188): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 188, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(159): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr123.php(22): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-05 10:57:25 --> Undefined property: stdClass::$kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(35): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 35, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-05 11:11:51 --> Undefined variable: terjemahstatus
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(48): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 48, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-05 11:12:04 --> Undefined variable: terjemahstatus
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(48): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 48, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-05 11:28:59 --> Undefined property: stdClass::$kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-05 11:29:07 --> Undefined property: stdClass::$kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-05 11:31:02 --> Call to undefined function App\Controllers\tgl_indo()
+#0 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-07-05 11:31:43 --> Call to undefined function App\Controllers\tgl_indo()
+#0 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2023-07-05 11:35:27 --> Undefined property: stdClass::$kepala
+#0 E:\laragon\www\sipega\app\Controllers\Gr123.php(84): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 84, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->filter()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2023-07-05 12:15:07 --> Table 'sipega.geser_apbd_detail' doesn't exist
+CRITICAL - 2023-07-05 12:15:07 --> Table 'sipega.geser_apbd_detail' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM g...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM g...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM g...')
+#3 E:\laragon\www\sipega\app\Models\Mgr123.php(22): CodeIgniter\Database\BaseConnection->query('SELECT * FROM g...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(135): App\Models\Mgr123->CekUse('1688529443816')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-05 12:15:18 --> Table 'sipega.geser_apbd_detail' doesn't exist
+CRITICAL - 2023-07-05 12:15:18 --> Table 'sipega.geser_apbd_detail' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM g...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM g...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM g...')
+#3 E:\laragon\www\sipega\app\Models\Mgr123.php(22): CodeIgniter\Database\BaseConnection->query('SELECT * FROM g...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(135): App\Models\Mgr123->CekUse('1688529443816')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-05 12:46:14 --> Table 'sipega.geser_apbd_detail' doesn't exist
+CRITICAL - 2023-07-05 12:46:14 --> Table 'sipega.geser_apbd_detail' doesn't exist
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM g...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM g...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM g...')
+#3 E:\laragon\www\sipega\app\Models\Mgr123.php(22): CodeIgniter\Database\BaseConnection->query('SELECT * FROM g...')
+#4 E:\laragon\www\sipega\app\Controllers\Gr123.php(135): App\Models\Mgr123->CekUse('1688529443816')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->delete()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-05 13:31:08 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tgl_update=NOW(), id_update='1586930688' WHERE id='1682383687'' at line 1
+CRITICAL - 2023-07-05 13:31:08 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tgl_update=NOW(), id_update='1586930688' WHERE id='1682383687'' at line 1
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE akses SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE akses SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE akses SE...')
+#3 E:\laragon\www\sipega\app\Models\Mak755.php(42): CodeIgniter\Database\BaseConnection->query('UPDATE akses SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Ak755.php(153): App\Models\Mak755->Resetx('1682383687', 'a42ea166ec71bfb...', '1586930688')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Ak755->reset()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2023-07-05 13:31:17 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tgl_update=NOW(), id_update='1586930688' WHERE id='1682383687'' at line 1
+CRITICAL - 2023-07-05 13:31:17 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'tgl_update=NOW(), id_update='1586930688' WHERE id='1682383687'' at line 1
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('UPDATE akses SE...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE akses SE...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE akses SE...')
+#3 E:\laragon\www\sipega\app\Models\Mak755.php(42): CodeIgniter\Database\BaseConnection->query('UPDATE akses SE...')
+#4 E:\laragon\www\sipega\app\Controllers\Ak755.php(153): App\Models\Mak755->Resetx('1682383687', 'a42ea166ec71bfb...', '1586930688')
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Ak755->reset()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Ak755))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-05 16:39:37 --> Undefined property: stdClass::$id_opd
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(141): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 141, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr123.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr123')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr123->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-05 16:53:48 --> Undefined variable: idop
+#0 E:\laragon\www\sipega\app\Views\gr123.php(88): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 88, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(159): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Gr123.php(22): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-07-05 19:13:35 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Kd827.php(20): CodeIgniter\Model->__call('getPangkat', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-05 19:14:10 --> You must set the database table to be used with your query.
+#0 E:\laragon\www\sipega\system\Model.php(545): CodeIgniter\Database\BaseConnection->table(NULL)
+#1 E:\laragon\www\sipega\system\Model.php(722): CodeIgniter\Model->builder()
+#2 E:\laragon\www\sipega\app\Controllers\Kd827.php(20): CodeIgniter\Model->__call('getPangkat', Array)
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->index()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2023-07-05 19:15:49 --> Cannot redeclare App\Models\Mod891::getData()
+#0 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+#1 {main}
+ERROR - 2023-07-05 19:16:05 --> Unknown column 'kode' in 'order clause'
+CRITICAL - 2023-07-05 19:16:05 --> Unknown column 'kode' in 'order clause'
+#0 E:\laragon\www\sipega\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM k...', 0)
+#1 E:\laragon\www\sipega\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM k...')
+#2 E:\laragon\www\sipega\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM k...')
+#3 E:\laragon\www\sipega\app\Models\Mod891.php(12): CodeIgniter\Database\BaseConnection->query('SELECT * FROM k...')
+#4 E:\laragon\www\sipega\app\Controllers\Kd827.php(20): App\Models\Mod891->getPangkat()
+#5 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->index()
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2023-07-05 19:16:18 --> Undefined variable: pangkatx
+#0 E:\laragon\www\sipega\app\Views\kd827.php(142): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 142, Array)
+#1 E:\laragon\www\sipega\app\Views\basis.php(159): include('E:\\laragon\\www\\...')
+#2 E:\laragon\www\sipega\system\View\View.php(210): include('E:\\laragon\\www\\...')
+#3 E:\laragon\www\sipega\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#4 E:\laragon\www\sipega\system\Common.php(1089): CodeIgniter\View\View->render('basis', Array, true)
+#5 E:\laragon\www\sipega\app\Controllers\Kd827.php(23): view('basis', Array)
+#6 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Kd827->index()
+#7 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kd827))
+#8 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}

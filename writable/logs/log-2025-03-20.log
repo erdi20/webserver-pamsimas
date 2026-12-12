@@ -1,0 +1,22 @@
+CRITICAL - 2025-03-20 16:01:07 --> Undefined variable: id_jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(270): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 270, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-20 16:01:16 --> Undefined variable: id_jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(270): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 270, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-20 18:20:44 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'D:\\laragon\\www\\...', 42, Array)
+#1 D:\laragon\www\pamsimas\app\Controllers\Jt087.php(42): sprintf('["%s","%s","%s"...', '<button type='b...', 'Reguler')
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Jt087->json()
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jt087))
+#4 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

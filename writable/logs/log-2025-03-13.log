@@ -1,0 +1,57 @@
+ERROR - 2025-03-13 06:10:13 --> Table 'pamsimas.sambungan' doesn't exist
+CRITICAL - 2025-03-13 06:10:13 --> Table 'pamsimas.sambungan' doesn't exist
+#0 D:\laragon\www\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM s...', 0)
+#1 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM s...')
+#2 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM s...')
+#3 D:\laragon\www\pamsimas\app\Models\Mjt087.php(17): CodeIgniter\Database\BaseConnection->query('SELECT * FROM s...')
+#4 D:\laragon\www\pamsimas\app\Controllers\Jt087.php(96): App\Models\Mjt087->CekUseJTagihan('01')
+#5 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Jt087->delete()
+#6 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jt087))
+#7 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2025-03-13 06:10:27 --> Table 'pamsimas.sambungan' doesn't exist
+CRITICAL - 2025-03-13 06:10:27 --> Table 'pamsimas.sambungan' doesn't exist
+#0 D:\laragon\www\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT * FROM s...', 0)
+#1 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM s...')
+#2 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM s...')
+#3 D:\laragon\www\pamsimas\app\Models\Mjt087.php(17): CodeIgniter\Database\BaseConnection->query('SELECT * FROM s...')
+#4 D:\laragon\www\pamsimas\app\Controllers\Jt087.php(96): App\Models\Mjt087->CekUseJTagihan('01')
+#5 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Jt087->delete()
+#6 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Jt087))
+#7 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-03-13 06:35:07 --> Undefined variable: status
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(56): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 56, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->json()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+ERROR - 2025-03-13 13:04:59 --> Table 'pamsimas.pamsimas_transaksi' doesn't exist
+CRITICAL - 2025-03-13 13:05:00 --> Table 'pamsimas.pamsimas_transaksi' doesn't exist
+#0 D:\laragon\www\pamsimas\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT (SELECT ...', 0)
+#1 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT (SELECT ...')
+#2 D:\laragon\www\pamsimas\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT (SELECT ...')
+#3 D:\laragon\www\pamsimas\app\Models\Msistem.php(19): CodeIgniter\Database\BaseConnection->query('SELECT (SELECT ...')
+#4 D:\laragon\www\pamsimas\app\Controllers\Basis.php(6): App\Models\Msistem->getDashboard01()
+#5 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#6 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#7 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-03-13 13:27:43 --> Undefined property: stdClass::$total_nominal
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(54): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 54, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->json()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-13 13:28:34 --> Undefined property: stdClass::$total_nominal
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(54): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 54, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->json()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

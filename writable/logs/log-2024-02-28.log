@@ -1,0 +1,51 @@
+ERROR - 2024-02-28 13:21:07 --> Unknown column 'a.id_grup' in 'field list'
+CRITICAL - 2024-02-28 13:21:07 --> Unknown column 'a.id_grup' in 'field list'
+#0 E:\laragon\www\simoga\system\Database\MySQLi\Connection.php(292): mysqli->query('SELECT a.id, a....', 0)
+#1 E:\laragon\www\simoga\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('SELECT a.id, a....')
+#2 E:\laragon\www\simoga\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT a.id, a....')
+#3 E:\laragon\www\simoga\app\Models\Mlog.php(33): CodeIgniter\Database\BaseConnection->query('SELECT a.id, a....')
+#4 E:\laragon\www\simoga\app\Controllers\BaseController.php(84): App\Models\Mlog->CekLogin('1586930688', '20c35ada75159e2...')
+#5 E:\laragon\www\simoga\app\Controllers\Dashboard.php(6): App\Controllers\BaseController->CekLogin()
+#6 E:\laragon\www\simoga\system\CodeIgniter.php(809): App\Controllers\Dashboard->__construct()
+#7 E:\laragon\www\simoga\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#8 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2024-02-28 13:22:17 --> Undefined property: stdClass::$id_grup
+#0 E:\laragon\www\simoga\app\Controllers\BaseController.php(118): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 118, Array)
+#1 E:\laragon\www\simoga\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#2 E:\laragon\www\simoga\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#3 E:\laragon\www\simoga\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#4 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-02-28 13:23:04 --> Undefined property: stdClass::$id_grup
+#0 E:\laragon\www\simoga\app\Controllers\BaseController.php(118): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 118, Array)
+#1 E:\laragon\www\simoga\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#2 E:\laragon\www\simoga\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#3 E:\laragon\www\simoga\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#4 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-02-28 13:23:31 --> Undefined variable: idgrup
+#0 E:\laragon\www\simoga\app\Controllers\BaseController.php(150): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 150, Array)
+#1 E:\laragon\www\simoga\app\Controllers\Basis.php(5): App\Controllers\BaseController->CekLogin2('dashboard', '001')
+#2 E:\laragon\www\simoga\system\CodeIgniter.php(832): App\Controllers\Basis->x001()
+#3 E:\laragon\www\simoga\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Basis))
+#4 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-02-28 13:25:40 --> Undefined variable: menu
+#0 E:\laragon\www\simoga\app\Controllers\Fo110.php(142): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 142, Array)
+#1 E:\laragon\www\simoga\system\CodeIgniter.php(832): App\Controllers\Fo110->delete()
+#2 E:\laragon\www\simoga\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fo110))
+#3 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-02-28 13:28:13 --> Undefined variable: menu
+#0 E:\laragon\www\simoga\app\Controllers\Fo110.php(142): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 142, Array)
+#1 E:\laragon\www\simoga\system\CodeIgniter.php(832): App\Controllers\Fo110->delete()
+#2 E:\laragon\www\simoga\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Fo110))
+#3 E:\laragon\www\simoga\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\simoga\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

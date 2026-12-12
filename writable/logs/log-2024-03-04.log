@@ -1,0 +1,54 @@
+CRITICAL - 2024-03-04 07:55:31 --> Undefined variable: id
+#0 E:\laragon\www\wpos\app\Models\Mpj700.php(16): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 16, Array)
+#1 E:\laragon\www\wpos\app\Controllers\Pj700.php(86): App\Models\Mpj700->Filter('brg1709483297', '1586930688')
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->addkeranjang()
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#4 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2024-03-04 07:55:39 --> Undefined variable: id
+#0 E:\laragon\www\wpos\app\Models\Mpj700.php(16): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 16, Array)
+#1 E:\laragon\www\wpos\app\Controllers\Pj700.php(86): App\Models\Mpj700->Filter('brg1709483297', '1586930688')
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->addkeranjang()
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#4 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+ERROR - 2024-03-04 07:56:32 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'i Scrub 120gr','11000','2','001','Pcs',NOW(),'0000-00-00','1586930688','')' at line 1
+CRITICAL - 2024-03-04 07:56:32 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'i Scrub 120gr','11000','2','001','Pcs',NOW(),'0000-00-00','1586930688','')' at line 1
+#0 E:\laragon\www\wpos\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO ker...', 0)
+#1 E:\laragon\www\wpos\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO ker...')
+#2 E:\laragon\www\wpos\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO ker...')
+#3 E:\laragon\www\wpos\app\Models\Mpj700.php(27): CodeIgniter\Database\BaseConnection->query('INSERT INTO ker...')
+#4 E:\laragon\www\wpos\app\Controllers\Pj700.php(90): App\Models\Mpj700->AddKeranjang(1709513792, 'brg1709483412', 'Shinzu'i Scrub ...', '11000', '2', '001', 'Pcs', '1586930688')
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->addkeranjang()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+ERROR - 2024-03-04 07:56:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'i Scrub 120gr','11000','2','001','Pcs',NOW(),'0000-00-00','1586930688','')' at line 1
+CRITICAL - 2024-03-04 07:56:40 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'i Scrub 120gr','11000','2','001','Pcs',NOW(),'0000-00-00','1586930688','')' at line 1
+#0 E:\laragon\www\wpos\system\Database\MySQLi\Connection.php(292): mysqli->query('INSERT INTO ker...', 0)
+#1 E:\laragon\www\wpos\system\Database\BaseConnection.php(670): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO ker...')
+#2 E:\laragon\www\wpos\system\Database\BaseConnection.php(598): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO ker...')
+#3 E:\laragon\www\wpos\app\Models\Mpj700.php(27): CodeIgniter\Database\BaseConnection->query('INSERT INTO ker...')
+#4 E:\laragon\www\wpos\app\Controllers\Pj700.php(90): App\Models\Mpj700->AddKeranjang(1709513800, 'brg1709483412', 'Shinzu'i Scrub ...', '11000', '2', '001', 'Pcs', '1586930688')
+#5 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->addkeranjang()
+#6 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#7 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-03-04 20:23:45 --> Too few arguments to function App\Models\Mpj700::Filter(), 1 passed in E:\laragon\www\wpos\app\Controllers\Pj700.php on line 54 and exactly 2 expected
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(54): App\Models\Mpj700->Filter('datadetail')
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->jsondetail()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2024-03-04 20:23:58 --> Too few arguments to function App\Models\Mpj700::Filter(), 1 passed in E:\laragon\www\wpos\app\Controllers\Pj700.php on line 54 and exactly 2 expected
+#0 E:\laragon\www\wpos\app\Controllers\Pj700.php(54): App\Models\Mpj700->Filter('datadetail')
+#1 E:\laragon\www\wpos\system\CodeIgniter.php(832): App\Controllers\Pj700->jsondetail()
+#2 E:\laragon\www\wpos\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pj700))
+#3 E:\laragon\www\wpos\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\wpos\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

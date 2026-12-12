@@ -1,0 +1,14 @@
+CRITICAL - 2026-11-25 12:51:47 --> Array to string conversion
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(216): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->batalPengaduan()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2026-11-25 12:52:18 --> Array to string conversion
+#0 /home/webin813/public_html/app/Controllers/ApiPublic.php(216): CodeIgniter\Debug\Exceptions->errorHandler()
+#1 /home/webin813/public_html/system/CodeIgniter.php(832): App\Controllers\ApiPublic->batalPengaduan()
+#2 /home/webin813/public_html/system/CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController()
+#3 /home/webin813/public_html/system/CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest()
+#4 /home/webin813/public_html/index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}

@@ -1,0 +1,87 @@
+CRITICAL - 2023-07-21 08:03:13 --> Undefined offset: 0
+#0 E:\laragon\www\sipega\app\Controllers\BaseController.php(169): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined offse...', 'E:\\laragon\\www\\...', 169, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr298.php(7): App\Controllers\BaseController->CekLogin2('form', 'gr298')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(809): App\Controllers\Gr298->__construct()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-21 09:41:34 --> Undefined property: App\Controllers\Vr100::$mvr100
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(90): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'E:\\laragon\\www\\...', 90, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->info()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 09:42:25 --> Undefined variable: status
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(112): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 112, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->info()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 09:43:59 --> Undefined variable: statusx
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(112): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 112, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->info()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 09:58:14 --> Undefined variable: umberdana
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(57): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 57, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 09:58:19 --> Undefined variable: umberdana
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(57): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 57, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 10:19:34 --> Use of undefined constant status - assumed 'status' (this will throw an Error in a future version of PHP)
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', 'E:\\laragon\\www\\...', 63, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 10:19:38 --> Use of undefined constant status - assumed 'status' (this will throw an Error in a future version of PHP)
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Use of undefine...', 'E:\\laragon\\www\\...', 63, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 10:19:53 --> Undefined variable: status
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(63): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 63, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 10:19:57 --> Undefined variable: status
+#0 E:\laragon\www\sipega\app\Controllers\Vr100.php(63): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'E:\\laragon\\www\\...', 63, Array)
+#1 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Vr100->json()
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Vr100))
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2023-07-21 10:40:16 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'E:\\laragon\\www\\...', 71, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr123.php(71): sprintf('<a class='dropd...', '1689907620020')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2023-07-21 10:40:22 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'E:\\laragon\\www\\...', 71, Array)
+#1 E:\laragon\www\sipega\app\Controllers\Gr123.php(71): sprintf('<a class='dropd...', '1689907620020')
+#2 E:\laragon\www\sipega\system\CodeIgniter.php(832): App\Controllers\Gr123->json()
+#3 E:\laragon\www\sipega\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Gr123))
+#4 E:\laragon\www\sipega\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 E:\laragon\www\sipega\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}

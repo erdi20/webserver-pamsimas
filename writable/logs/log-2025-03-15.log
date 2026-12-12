@@ -1,0 +1,48 @@
+CRITICAL - 2025-03-15 04:05:57 --> sprintf(): Too few arguments
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'sprintf(): Too ...', 'D:\\laragon\\www\\...', 63, Array)
+#1 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(63): sprintf('["%s","%s","%s"...', '202502', 'ID: 17418526974...', 'Meter 1: 10 <br...', 'ID Tarif: 002 <...', 'Nominal 1: 2700...', 'ID Fee Admin: 0...', 'ID Denda:  <br>...', '36400', '')
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->json()
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#4 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#6 {main}
+CRITICAL - 2025-03-15 04:12:39 --> Undefined variable: Total
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(63): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 63, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->json()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-15 04:51:24 --> Too few arguments to function App\Controllers\Tr980::hitungDenda(), 0 passed in D:\laragon\www\pamsimas\system\CodeIgniter.php on line 832 and exactly 2 expected
+#0 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2025-03-15 04:51:36 --> Too few arguments to function App\Controllers\Tr980::hitungDenda(), 0 passed in D:\laragon\www\pamsimas\system\CodeIgniter.php on line 832 and exactly 2 expected
+#0 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#4 {main}
+CRITICAL - 2025-03-15 04:53:43 --> Undefined variable: id_sambungan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(236): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 236, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-15 19:21:17 --> Undefined variable: id_sambungan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(237): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined varia...', 'D:\\laragon\\www\\...', 237, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
+CRITICAL - 2025-03-15 20:20:24 --> Undefined property: stdClass::$id_jenis_tagihan
+#0 D:\laragon\www\pamsimas\app\Controllers\Tr980.php(232): CodeIgniter\Debug\Exceptions->errorHandler(8, 'Undefined prope...', 'D:\\laragon\\www\\...', 232, Array)
+#1 D:\laragon\www\pamsimas\system\CodeIgniter.php(832): App\Controllers\Tr980->hitungDenda()
+#2 D:\laragon\www\pamsimas\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tr980))
+#3 D:\laragon\www\pamsimas\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 D:\laragon\www\pamsimas\index.php(39): CodeIgniter\CodeIgniter->run()
+#5 {main}
